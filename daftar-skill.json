@@ -1,8 +1,15 @@
 {
-  "versi": 1,
+  "versi": 2,
   "diperbarui": "2026-12-18",
-  "catatan": "Daftar skill untuk paket YouTube Musik Skill. Muse membaca daftar ini sebelum memasang skill tambahan. Skill baru ditambahkan dengan mengedit file ini dan menaikkan versi, tanpa upload ulang zip.",
+  "catatan": "Daftar skill ATH. Skill buatan sendiri ada di folder skills/ repo ini, skill luar cukup link GitHub. Muse membaca daftar ini sebelum memasang. Update dengan mengedit file ini dan menaikkan versi, tanpa upload ulang zip.",
   "skill": [
+    {
+      "nama": "youtube-musik",
+      "sumber": "repo:skills/youtube-musik",
+      "status": "wajib",
+      "versi_skill": "1.0.0",
+      "catatan": "Baca skills/youtube-musik/SKILL.md dan PROMPT-PASANG.txt, ikuti alur 12 langkah."
+    },
     {
       "nama": "youtube-agent-skill",
       "sumber": "https://github.com/Jakeschincariol/youtube-agent-skill",

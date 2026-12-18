@@ -1,0 +1,18 @@
+Pasang skill ini. Baca SKILL.md di dalam zip sampai selesai dulu, lalu ikuti alur 12 langkahnya persis urut, jangan melompat dan jangan mengubah urutan.
+
+Aturan yang sudah saya kunci, jangan ditanyakan ulang sebagai pilihan baru:
+- Tema channel musik, nama skill sementara YouTube Musik Skill.
+- Folder kerja lokal youtube-musik/ untuk Paket Lagu lengkap, pecahan per lagu, cover Yue, thumbnail buatan sendiri, footage lokal, dan hasil render.
+- Drive hanya gudang stok footage. Footage yang sudah diunduh disimpan lokal dan dipakai ulang. Stok baru hanya diunduh kalau saya perintah: download stok footage terbaru.
+- Email channel berbeda dari channel utama, masuk lewat formulir aman Secure Vault. Jangan minta kata sandi, token, client_secret, atau kode apa pun lewat chat.
+- Identitas channel: kamu siapkan pilihan nama, handle, foto, sampul, dan bio, saya yang memilih. Channel dibuat sesudah pilihan saya terkunci.
+- OAuth Drive dan YouTube sesudah channel jadi. Tanya dulu saya sudah punya client_id dan client_secret atau belum. Kalau sudah, saya masukkan lewat formulir aman. Kalau belum, pandu saya dengan tutorial bergambar di references/tutorial-oauth.md, satu tahap per pesan.
+- Scope Drive akses penuh khusus akun stok, tapi kamu hanya boleh menyentuh folder stok footage-nya.
+- Remotion optional, tanya saya dulu sebelum memasang.
+- Sesudah tersambung, langsung tawarkan tiga fitur: Single Link, Channel/Playlist, Banyak Link. Jangan uji satu lagu dulu.
+- Album hasil download dipecah per lagu dari chapter atau Timestamp, cadangan deteksi jeda senyap. Lagu dobel ditandai plus note untuk saya, jangan dihapus otomatis. Hasil cover bukan dobel.
+- Cover Yue jadi opsi sesudah Paket Lagu lengkap, dan saya juga bisa perintah buat cover langsung kapan pun. Tampilkan dulu daftar lagu yang sudah terpecah untuk saya pilih. Catat genre, suara atau vokal, dan deskripsi setting tiap hasil cover.
+- Render footage lokal acak dengan fade, judul lagu di atas, tanpa spektrum. Hasil render saya periksa dulu sebelum upload terjadwal. Jangan upload apa pun sebelum saya setujui hasil dan jadwalnya.
+- Laporkan tiap langkah selesai atau gagal apa adanya, jangan mengklaim tersambung atau terpasang sebelum terbukti.
+
+Mulai dari langkah 1 sekarang, dan berhenti untuk bertanya hanya kalau memang butuh keputusan atau data dari saya.

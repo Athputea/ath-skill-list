@@ -1,0 +1,5 @@
+name: humanizer
+title: "Humanizer"
+description: "Rewrite AI-sounding text so it reads human without changing meaning: remove AI tells in hooks, captions, scripts, and reports."
+category: "Work and knowledge"
+include_in_prompt: true
