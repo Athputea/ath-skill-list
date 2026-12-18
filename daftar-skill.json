@@ -1,0 +1,62 @@
+{
+  "versi": 1,
+  "diperbarui": "2026-12-18",
+  "catatan": "Daftar skill untuk paket YouTube Musik Skill. Muse membaca daftar ini sebelum memasang skill tambahan. Skill baru ditambahkan dengan mengedit file ini dan menaikkan versi, tanpa upload ulang zip.",
+  "skill": [
+    {
+      "nama": "youtube-agent-skill",
+      "sumber": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "status": "wajib",
+      "catatan": "Pasang utuh, sudah diaudit, tanpa audit ulang."
+    },
+    {
+      "nama": "anti-slop",
+      "sumber": "https://github.com/miqdadbadjuber/anti-slop",
+      "status": "wajib",
+      "catatan": "Untuk judul, deskripsi, bio, dan teks thumbnail."
+    },
+    {
+      "nama": "yt-dlp",
+      "sumber": "https://github.com/yt-dlp/yt-dlp",
+      "status": "wajib",
+      "catatan": "Alat unduh, dipakai tanpa cookies."
+    },
+    {
+      "nama": "ffmpeg",
+      "sumber": "https://github.com/FFmpeg/FFmpeg",
+      "status": "wajib",
+      "catatan": "Pasang lewat paket sistem bila belum ada, jangan build dari sumber."
+    },
+    {
+      "nama": "remotion",
+      "sumber": "https://github.com/remotion-dev/skills",
+      "status": "optional",
+      "catatan": "Tanya Buu dulu sebelum memasang."
+    },
+    {
+      "nama": "thumbnail-design",
+      "sumber": "bundel-zip:skills-tambahan/thumbnail-design",
+      "status": "wajib"
+    },
+    {
+      "nama": "copywriting",
+      "sumber": "bundel-zip:skills-tambahan/copywriting",
+      "status": "wajib"
+    },
+    {
+      "nama": "humanizer",
+      "sumber": "bundel-zip:skills-tambahan/humanizer",
+      "status": "wajib"
+    },
+    {
+      "nama": "content-strategy",
+      "sumber": "bundel-zip:skills-tambahan/content-strategy",
+      "status": "wajib"
+    },
+    {
+      "nama": "creator-monetization",
+      "sumber": "bundel-zip:skills-tambahan/creator-monetization",
+      "status": "wajib"
+    }
+  ]
+}
