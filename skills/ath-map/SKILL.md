@@ -1,0 +1,86 @@
+---
+name: ath-map
+description: Video peta ATH vertikal, dua format geografi bebas durasi dan Made in Country daftar perusahaan. Pakai saat Buu minta video peta negara, fakta geografi, atau daftar perusahaan dari satu negara.
+---
+
+# ATH Map
+
+Skill peta versi ATH. Video jadi tidak membawa nama siapa pun selain
+channel Buu. Dua format, mesin render bisa sama, isi dan alur beda:
+
+1. **Geografi**: fakta negara atau wilayah di atas peta. Durasi
+   bebas mengikuti isi, Muse usulkan per topik, Buu putuskan.
+   Jangan disamakan 60 detik dengan tema lain.
+2. **Made in Country**: daftar perusahaan dari satu negara di atas
+   peta. Jumlah perusahaan per video belum dikunci, tanya Buu saat
+   produksi.
+
+Mesin render peta disiapkan lokal di komputer Muse yang menjalankan
+skill ini. Repo ini berisi alur dan aturan ATH, bukan mesin pihak
+lain.
+
+## Aturan naskah
+
+- Satu fakta utama, ditambah fakta pendamping yang selaras.
+  Tawarkan fakta pendamping sebagai pilihan, Buu boleh menggabungkan
+  lebih dari satu.
+- Rangkai fakta berantai sebab-akibat, misalnya jarak ke luas
+  wilayah ke jumlah penduduk ke kepadatan penduduk sebagai titik
+  seru.
+- Penutup sisi baik dan sisi buruk ditulis langsung sebagai
+  kalimat, tanpa kata "Positifnya" dan tanpa kata "Negatifnya",
+  lalu pertanyaan pemancing komentar.
+- Tempo suara normal. Durasi dikejar dengan naskah lebih panjang,
+  bukan memperlambat narasi atau jeda panjang.
+- Caption kata kunci per adegan boleh, selama bahasa nyambung.
+  Subtitle kata per kata tidak wajib.
+- Angka dan klaim wajib dicek fakta dan cocok antara naskah,
+  caption, dan thumbnail.
+
+## Alur produksi
+
+1. Kasih 10 pilihan ide negara atau topik. Buu pilih nomor atau
+   kasih ide sendiri, lalu pilih fakta pendamping yang mau digabung.
+2. Tanya bahasa produksi. Usulkan durasi mengikuti isi, Buu putuskan.
+3. Tulis naskah fakta berantai, tunjukkan ke Buu, tunggu setuju.
+4. Voiceover sesuai aturan bersama, contoh suara disetujui dulu.
+5. Sesudah voiceover jadi, buat pratinjau frame pembuka untuk
+   dinilai Buu sebelum render penuh.
+6. Thumbnail kreatif dan variatif per topik, tidak satu pola untuk
+   semua video. Satu pola yang disetujui: daratan negara sorotan
+   diisi pola benderanya mengikuti bentuk wilayah, judul besar
+   tetap terlihat. Pola lain bergantian supaya tidak monoton.
+7. Render penuh 30 fps asli, tanpa frame blending, walau lebih
+   lama. Periksa zoom halus, label terbaca, panah dan jarak sesuai
+   angka naskah.
+8. Paket upload disiapkan atau serahkan ke skill multiplatform.
+9. Catat negara dan fakta terpakai di catatan produksi lokal.
+
+## Aturan bersama skill ATH
+
+1. Bahasa dipilih Buu saat produksi, jangan diasumsikan.
+2. Produksi mulai dari 10 pilihan ide. Buu pilih nomor atau kasih
+   ide sendiri. Jangan langsung render sebelum Buu memilih.
+3. Komentar atau masukan perubahan dari Buu artinya bahas dulu.
+   Kerjakan sesudah pembahasan beres dan Buu memberi perintah buat
+   yang jelas. Ikuti instruksi spesifik Buu apa adanya dulu.
+4. Catatan produksi (topik, gaya, manuver yang sudah terpakai)
+   disimpan lokal di komputer Muse yang menjalankan skill ini,
+   bukan di repo.
+5. Voiceover: utama Google AI Studio Speech Playground lewat login
+   browser, tanpa API key. Piper dan edge-tts hanya cadangan karena
+   dinilai terlalu kaku. Bila API, Gemini saja. Sebelum voiceover
+   penuh, tanya suara pria atau wanita per use case, putarkan contoh
+   dari folder katalog-suara, Buu setujui dulu baru generate penuh.
+6. Tidak ada rahasia di repo atau zip: kata sandi, token, dan
+   client_secret masuk lewat formulir aman Muse ke Secure Vault,
+   tidak pernah lewat chat atau berkas biasa.
+7. Prompt yang akan disalin Buu ditulis dalam kotak kode.
+8. Upload hanya sesudah Buu memeriksa hasil dan menyetujui.
+
+## Aturan keras khusus
+
+- Render standar 30 fps penuh.
+- Tanpa kata "Positifnya" dan "Negatifnya" di narasi.
+- Pratinjau frame awal sesudah voiceover wajib sebelum render penuh.
+- Thumbnail variatif, jangan pola sama terus.

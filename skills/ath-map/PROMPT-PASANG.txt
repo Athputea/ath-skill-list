@@ -1,0 +1,11 @@
+Pasang skill ATH Map dari repo ATH Skill List ini. Baca SKILL.md di folder skill-nya sampai selesai dulu, lalu ikuti alurnya persis urut.
+
+Aturan yang sudah saya kunci, jangan ditanyakan ulang sebagai pilihan baru:
+- Bahasa dipilih saat produksi.
+- Mulai dari 10 pilihan ide, saya pilih nomor atau kasih ide sendiri.
+- Catatan produksi lokal di komputer kamu, bukan repo.
+- Voiceover utama Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh.
+- Dua format: geografi bebas durasi dan Made in Country. Jumlah perusahaan tanya saya saat produksi.
+- Fakta berantai, tempo suara normal, penutup sisi baik-buruk tanpa kata Positifnya/Negatifnya.
+- Pratinjau frame awal sesudah voiceover, render 30 fps penuh, thumbnail variatif pola daratan bendera.
+- Laporkan tiap tahap selesai atau gagal apa adanya. Jangan upload apa pun sebelum saya setujui hasil dan jadwalnya.

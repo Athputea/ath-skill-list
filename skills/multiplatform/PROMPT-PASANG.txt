@@ -1,0 +1,11 @@
+Pasang skill Multiplatform dari repo ATH Skill List ini. Baca SKILL.md di folder skill-nya sampai selesai dulu, lalu ikuti alurnya persis urut.
+
+Aturan yang sudah saya kunci, jangan ditanyakan ulang sebagai pilihan baru:
+- Bahasa dipilih saat produksi.
+- Mulai dari 10 pilihan ide, saya pilih nomor atau kasih ide sendiri.
+- Catatan produksi lokal di komputer kamu, bukan repo.
+- Voiceover utama Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh.
+- Video utama jadi dulu, baru tanya saya posting ke platform mana. Paket hanya untuk platform pilihan.
+- Upload otomatis YouTube OAuth dan Facebook Page OAuth. TikTok hanya paket siap salin, saya posting sendiri.
+- Durasi konten bebas, video di atas 90 detik ke Facebook jadi video Page biasa.
+- Laporkan tiap tahap selesai atau gagal apa adanya. Jangan upload apa pun sebelum saya setujui hasil dan jadwalnya.

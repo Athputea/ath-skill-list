@@ -1,6 +1,6 @@
 {
-  "versi": 2,
-  "diperbarui": "2026-12-18",
+  "versi": 3,
+  "diperbarui": "2026-12-20",
   "catatan": "Daftar skill ATH. Skill buatan sendiri ada di folder skills/ repo ini, skill luar cukup link GitHub. Muse membaca daftar ini sebelum memasang. Update dengan mengedit file ini dan menaikkan versi, tanpa upload ulang zip.",
   "skill": [
     {
@@ -64,6 +64,48 @@
       "nama": "creator-monetization",
       "sumber": "bundel-zip:skills-tambahan/creator-monetization",
       "status": "wajib"
+    },
+    {
+      "nama": "stikman",
+      "sumber": "repo:skills/stikman",
+      "status": "wajib",
+      "versi_skill": "1.0.0",
+      "catatan": "Video stikman 60 detik tiga format uang, komedi, VS. Wajib tanya format dan topik dulu. Baca skills/stikman/SKILL.md dan PROMPT-PASANG.txt."
+    },
+    {
+      "nama": "parking-tutorial",
+      "sumber": "repo:skills/parking-tutorial",
+      "status": "wajib",
+      "versi_skill": "1.0.0",
+      "catatan": "Tutorial manuver parkir standar 25 detik rentang 15-35. Baca skills/parking-tutorial/SKILL.md dan PROMPT-PASANG.txt."
+    },
+    {
+      "nama": "konten-animasi",
+      "sumber": "repo:skills/konten-animasi",
+      "status": "wajib",
+      "versi_skill": "1.0.0",
+      "catatan": "Animasi 9:16 60 detik, gaya 1-29 dari referensi-gaya di folder skill. Baca skills/konten-animasi/SKILL.md dan PROMPT-PASANG.txt."
+    },
+    {
+      "nama": "ath-map",
+      "sumber": "repo:skills/ath-map",
+      "status": "wajib",
+      "versi_skill": "1.0.0",
+      "catatan": "Video peta geografi bebas durasi dan Made in Country, render 30 fps penuh. Mesin render disiapkan lokal. Baca skills/ath-map/SKILL.md dan PROMPT-PASANG.txt."
+    },
+    {
+      "nama": "multiplatform",
+      "sumber": "repo:skills/multiplatform",
+      "status": "wajib",
+      "versi_skill": "1.0.0",
+      "catatan": "Satu video YouTube/TikTok/Facebook. Upload otomatis YouTube dan Facebook Page OAuth, TikTok paket siap salin. Baca skills/multiplatform/SKILL.md dan PROMPT-PASANG.txt."
+    },
+    {
+      "nama": "katalog-suara",
+      "sumber": "repo:skills/katalog-suara",
+      "status": "wajib",
+      "versi_skill": "1.0.0",
+      "catatan": "Sepuluh contoh WAV dan aturan voiceover bersama. Kebutuhan instalasi skill yang memakai voiceover. Baca skills/katalog-suara/SKILL.md dan PROMPT-PASANG.txt."
     }
   ]
 }
