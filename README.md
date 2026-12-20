@@ -20,7 +20,7 @@ zip instalasi untuk Muse yang tidak bisa membuka repo.
 | `konten-animasi` | Animasi 60 detik, gaya 1-29, rasio 9:16 atau 16:9 ditanyakan |
 | `cerita-seram` | Cerita seram khusus fiksi horor siluet wayang, dua babak, rasio ditanyakan |
 | `ath-map` | Video peta geografi bebas durasi dan Made in Country, rasio ditanyakan |
-| `multiplatform` | Satu video untuk YouTube, TikTok, Facebook |
+| `multiplatform` | Satu video untuk YouTube, TikTok, Facebook; paket YouTube wajib youtube-agent |
 | `katalog-suara` | Sepuluh contoh suara dan aturan voiceover bersama |
 
 Aturan bersama skill produksi non-musik (stikman, cerita-seram,
@@ -34,6 +34,10 @@ dilarang menggantikan diam-diam, hanya cadangan uji yang
 dinyatakan terang dan disetujui Buu. Fps rendah hanya bila Buu
 bilang uji coba. youtube-musik mendatar bawaannya, katalog-suara
 tanpa gambar, multiplatform mengikuti rasio video utama.
+Multiplatform: tiap platform paket upload dibuat sendiri dari nol,
+caption antar platform dilarang identik, urutan upload tidak
+menentukan isi paket, dan paket YouTube wajib dibuat memakai skill
+youtube-agent (pasang dulu dari daftar bila belum ada).
 
 ## Cara pasang dari repo
 

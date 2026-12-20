@@ -13,22 +13,35 @@ konten sama. Yang beda paket upload-nya per platform.
 1. Video utama dibuat dulu sampai jadi, dari skill produksi mana pun.
 2. Sesudah video jadi, Muse tanya Buu mau posting ke platform mana
    saja. Jangan langsung membuat tiga paket.
-3. Paket hanya dibuat untuk platform pilihan Buu.
-4. Cek file terhadap batas platform pilihan: durasi, rasio video
+3. Paket hanya dibuat untuk platform pilihan Buu. Tiap platform
+   paketnya dibuat sendiri dari nol mengikuti aturan platform itu,
+   bukan menyalin caption, hashtag, atau judul platform lain.
+   Urutan upload tidak menentukan isi paket: upload TikTok duluan
+   tidak berarti paket YouTube ikut caption dan hashtag TikTok.
+4. Bila YouTube termasuk pilihan, paket YouTube wajib dibuat memakai
+   skill youtube-agent (lihat aturan YouTube di bawah). Bila
+   youtube-agent belum terpasang di Muse ini, pasang dulu dari
+   `daftar-skill.json` sebelum membuat paket YouTube. Jangan
+   melewatkannya diam-diam dan jangan menggantinya dengan tebakan
+   sendiri.
+5. Cek file terhadap batas platform pilihan: durasi, rasio video
    utama apa adanya (9:16 atau 16:9 pilihan Buu saat produksi,
    jangan dipotong atau diubah di tahap ini),
    audio, tidak ada watermark platform lain, teks aman dari tombol
    platform pilihan.
-5. Satu halaman rencana ditunjukkan, satu persetujuan Buu untuk
+6. Satu halaman rencana ditunjukkan, satu persetujuan Buu untuk
    semua platform pilihan sekaligus.
-6. Posting sesuai jalur tiap platform di bawah.
-7. Link tayang dicatat lokal, dicek dobel supaya video yang sama
+7. Posting sesuai jalur tiap platform di bawah.
+8. Link tayang dicatat lokal, dicek dobel supaya video yang sama
    tidak terposting dua kali di akun yang sama.
 
 ## Jalur posting
 
 - **YouTube**: upload otomatis lewat OAuth YouTube. Kredensial masuk
-  lewat formulir aman Secure Vault, tidak lewat chat.
+  lewat formulir aman Secure Vault, tidak lewat chat. Saat akan
+  upload ke YouTube, wajib memakai skill youtube-agent untuk
+  membuat paketnya (judul, deskripsi, tag, hook). Tanpa
+  youtube-agent, paket YouTube tidak boleh dibuat apalagi diupload.
 - **Facebook**: upload otomatis lewat OAuth Facebook ke Page.
   Profil pribadi tidak didukung API, harus Page dengan nama channel
   yang sama. Aplikasi Meta dibuat sendiri oleh Muse atau Buu dalam
@@ -47,15 +60,28 @@ Tanpa layanan posting berbayar. Semua jalur di atas gratis.
 
 Hook tiga lapis di 1-3 detik pertama: frame pertama, teks layar,
 kalimat pertama. Caption mengulang hook itu di baris pertama.
-Satu caption satu tujuan, satu CTA saja. Caption tidak sama persis
-antarplatform, tetapi fakta dan angka wajib sama dengan isi video
-dan transkrip final.
+Satu caption satu tujuan, satu CTA saja. Caption dilarang identik
+antarplatform dan tiap paket dibuat dari nol per platform, tetapi
+fakta dan angka wajib sama dengan isi video dan transkrip final.
+Hashtag satu platform dilarang nyangkut di paket platform lain,
+terutama hashtag TikTok di paket YouTube.
 
-### YouTube Shorts
+### YouTube (wajib youtube-agent)
 
+- Paket upload YouTube wajib dibuat memakai skill youtube-agent:
+  judul, deskripsi, tag, dan hook mengikuti aturan YouTube dari
+  skill itu. Ini ketetapan Buu, bukan pilihan.
+- Bila youtube-agent belum terpasang di Muse ini, Muse wajib
+  memasangnya dulu dari entri `youtube-agent-skill` di
+  `daftar-skill.json` sebelum membuat paket YouTube. Jangan
+  melewatkannya diam-diam, jangan mengarang judul sendiri sebagai
+  pengganti.
 - Judul di bawah 100 karakter, kata kunci pencarian di depan.
-- Deskripsi singkat, hashtag 3-5, CTA subscribe.
+- Deskripsi singkat, hashtag 3-5 sesuai YouTube, CTA subscribe.
+  Hashtag dan caption TikTok atau Facebook dilarang disalin ke sini.
 - Cover dari frame pembuka.
+- Sumber judul YouTube dicatat di paket: dihasilkan youtube-agent,
+  supaya pemeriksa bisa membuktikan skill itu benar dipakai.
 
 ### TikTok (paket siap salin)
 
@@ -77,11 +103,15 @@ dan transkrip final.
 
 ## Pemeriksa otomatis
 
-Sebelum paket ditunjukkan ke Buu, Muse cek sendiri: batas karakter,
-jumlah hashtag, caption antarplatform tidak identik, angka cocok
-transkrip final, tidak ada watermark platform lain, satu CTA per
-caption, teks aman dari tombol. Yang gagal diperbaiki dulu, bukan
-dilempar ke Buu.
+Sebelum paket ditunjukkan ke Buu, Muse cek sendiri dan pemeriksa
+menolak paket yang gagal: batas karakter, jumlah dan kesesuaian
+hashtag per platform, caption antarplatform tidak identik, hashtag
+TikTok tidak nyangkut di paket YouTube, judul YouTube tercatat
+sumbernya dari youtube-agent, angka cocok transkrip final, tidak
+ada watermark platform lain, satu CTA per caption, teks aman dari
+tombol. Yang gagal diperbaiki dulu, bukan dilempar ke Buu. Paket
+YouTube tanpa catatan sumber youtube-agent dianggap gagal dan
+tidak boleh ditunjukkan apalagi diupload.
 
 ## Aturan bersama skill ATH
 

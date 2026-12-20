@@ -1,5 +1,5 @@
 {
-  "versi": 6,
+  "versi": 7,
   "diperbarui": "2026-12-20",
   "catatan": "Daftar skill ATH. Skill buatan sendiri ada di folder skills/ repo ini, skill luar cukup link GitHub. Muse membaca daftar ini sebelum memasang. Update dengan mengedit file ini dan menaikkan versi, tanpa upload ulang zip.",
   "skill": [
@@ -14,7 +14,7 @@
       "nama": "youtube-agent-skill",
       "sumber": "https://github.com/Jakeschincariol/youtube-agent-skill",
       "status": "wajib",
-      "catatan": "Pasang utuh, sudah diaudit, tanpa audit ulang."
+      "catatan": "Pasang utuh, sudah diaudit, tanpa audit ulang. Wajib dipakai saat akan upload ke YouTube: paket judul, deskripsi, tag, dan hook YouTube dibuat memakai skill ini, bukan salin caption platform lain."
     },
     {
       "nama": "anti-slop",
@@ -97,8 +97,8 @@
       "nama": "multiplatform",
       "sumber": "repo:skills/multiplatform",
       "status": "wajib",
-      "versi_skill": "1.1.0",
-      "catatan": "Satu video YouTube/TikTok/Facebook mengikuti rasio video utama. Upload otomatis YouTube dan Facebook Page OAuth, TikTok paket siap salin. Baca skills/multiplatform/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.2.0",
+      "catatan": "Satu video YouTube/TikTok/Facebook mengikuti rasio video utama. Tiap platform paket dibuat sendiri dari nol, caption antar platform dilarang identik, urutan upload tidak menentukan isi paket. Paket YouTube wajib dibuat memakai skill youtube-agent, pasang dulu dari daftar ini bila belum ada, sumber judul dicatat. Upload otomatis YouTube dan Facebook Page OAuth, TikTok paket siap salin. Baca skills/multiplatform/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "katalog-suara",
