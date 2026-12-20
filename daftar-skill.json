@@ -1,5 +1,5 @@
 {
-  "versi": 4,
+  "versi": 5,
   "diperbarui": "2026-12-20",
   "catatan": "Daftar skill ATH. Skill buatan sendiri ada di folder skills/ repo ini, skill luar cukup link GitHub. Muse membaca daftar ini sebelum memasang. Update dengan mengedit file ini dan menaikkan versi, tanpa upload ulang zip.",
   "skill": [
@@ -69,8 +69,8 @@
       "nama": "stikman",
       "sumber": "repo:skills/stikman",
       "status": "wajib",
-      "versi_skill": "1.1.0",
-      "catatan": "Video stikman 60 detik tiga format uang, komedi, VS, plus gaya pantai malam. Wajib tanya format dan topik dulu. Baca skills/stikman/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.2.0",
+      "catatan": "Video stikman empat format uang, komedi, VS (60 detik) dan cerita (durasi mengikuti isi), plus gaya pantai malam. Prompt membuat cerita, alur detail per babak sebelum render, voiceover wajib Google AI Studio. Wajib tanya format dan topik dulu. Baca skills/stikman/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "parking-tutorial",

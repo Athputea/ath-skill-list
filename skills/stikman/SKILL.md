@@ -1,12 +1,13 @@
 ---
 name: stikman
-description: Video stikman vertikal 60 detik, satu skill tiga format (uang, komedi, VS). Pakai saat Buu minta video stikman, cerita uang stikman, sketsa komedi stikman, atau perbandingan VS stikman. Wajib tanya format dan topik dulu sebelum produksi.
+description: Video stikman vertikal, satu skill empat format (uang, komedi, VS, cerita). Tiga format pertama standar 60 detik, format cerita durasi mengikuti isi. Pakai saat Buu minta video stikman atau cerita stikman. Wajib tanya format dan topik dulu sebelum produksi.
 ---
 
 # Stikman ATH
 
-Satu skill, tiga format. Standar durasi 60 detik untuk semua format,
-tidak disamakan dengan tema lain di luar skill ini.
+Satu skill, empat format. Uang, komedi, dan VS standar 60 detik.
+Format cerita durasinya mengikuti isi dan keinginan Buu, tidak
+dikunci 60 detik dan tidak disamakan dengan tema lain.
 
 ## Format
 
@@ -18,6 +19,10 @@ tidak disamakan dengan tema lain di luar skill ini.
 3. **VS**: perbandingan dua atau tiga hal yang bertanding visual,
    misalnya bakat lawan kerja keras lawan konsistensi. Topik bebas,
    tidak hanya uang.
+4. **Cerita**: cerita bebas bertokoh stikman, latar dan gaya bebas.
+   Cerita ditentukan Buu langsung, atau Muse memberi 10 pilihan
+   ide dan Buu memilih nomornya. Durasi mengikuti isi cerita dan
+   keinginan Buu.
 
 ## Gaya dan contoh adegan
 
@@ -34,6 +39,45 @@ tidak disamakan dengan tema lain di luar skill ini.
 - Gaya lain boleh diusulkan Muse sebagai pilihan, Buu yang
   memutuskan. Jangan mengunci satu gaya untuk semua video.
 
+## Prompt membuat cerita stikman
+
+Pakai prompt ini sebagai pegangan saat Buu minta dibuatkan cerita
+stikman, atau sesuaikan isinya dengan perintah Buu:
+
+```text
+Buat video cerita stikman vertikal 9:16 dengan mesin kode lokal.
+Tanya dulu format dan topiknya, jangan memilih sendiri. Cerita
+ditentukan saya langsung, atau kamu beri 10 pilihan ide dan saya
+pilih nomornya. Bahasa produksi tanya dulu. Sebelum render,
+tunjukkan alur detail per babak: judul kerja, perkiraan detik
+tiap babak, kejadian visual, baris voiceover, teks layar,
+penutup/CTA, dan rencana thumbnail. Render hanya sesudah saya
+bilang buat. Voiceover wajib Google AI Studio lewat login
+browser, contoh suara dari katalog disetujui dulu. Jangan pakai
+Piper atau edge-tts sebagai pengganti diam-diam; kalau browser
+tidak bisa dibuka, berhenti dan lapor. Durasi format cerita
+mengikuti isi. Render fps rendah hanya bila saya bilang uji coba.
+```
+
+Alur detail wajib sebelum render untuk format cerita: judul
+kerja, babak per babak dengan perkiraan detik, kejadian visual,
+baris voiceover, teks layar, penutup/CTA, dan rencana thumbnail.
+Tunjukkan ke Buu, render hanya sesudah Buu bilang buat.
+
+## Batasan mesin
+
+- Latar flat vector sederhana: pantai, desa, kota, ruangan, luar
+  angkasa dan latar sederhana lain bisa digambar; tekstur foto
+  dan detail realistis tidak bisa.
+- Karakter stikman garis: gerakan dasar seperti berjalan, berlari,
+  melambai, jatuh, dan menunjuk bisa; ekspresi wajah detail dan
+  gerakan halus seperti manusia asli tidak bisa.
+- Efek sederhana bisa: ombak, bintang berkelip, hujan, api kecil.
+  Ledakan realistis, air muncrat detail, dan asap tebal lemah.
+- Teks dan caption huruf besar jelas terbaca.
+- Kekuatan format ini di naskah dan voiceover, bukan realisme
+  gambar. Ceritanya bisa luas selama visualnya sederhana.
+
 ## Alur produksi
 
 1. Tanya Buu mau format apa dan topik apa. Jangan memilih sendiri
@@ -41,13 +85,14 @@ tidak disamakan dengan tema lain di luar skill ini.
 2. Kasih 10 pilihan ide untuk format pilihan Buu. Buu pilih nomor
    atau kasih ide sendiri.
 3. Tanya bahasa produksi.
-4. Tulis naskah 60 detik: hook di 3 detik pertama, isi per babak,
-   penutup dengan pertanyaan atau CTA satu saja. Tunjukkan ke Buu,
-   tunggu setuju.
+4. Tulis naskah: hook di 3 detik pertama, isi per babak, penutup
+   dengan pertanyaan atau CTA satu saja. Uang, komedi, dan VS
+   60 detik; cerita mengikuti isi. Untuk cerita, alur detail per
+   babak wajib ditunjukkan dulu. Tunggu Buu setuju.
 5. Rencana adegan per babak ditunjukkan, Buu setujui.
 6. Voiceover sesuai aturan bersama, contoh suara disetujui dulu.
 7. Pratinjau frame kunci ditunjukkan sebelum render penuh.
-8. Render vertikal 9:16, 60 detik. Periksa hasil: durasi, suara
+8. Render vertikal 9:16 sesuai durasi formatnya. Periksa hasil: durasi, suara
    sinkron, teks terbaca, tidak ada frame rusak.
 9. Paket upload disiapkan (judul, caption, hashtag) atau serahkan
    ke skill multiplatform bila Buu mau posting ke beberapa platform.
@@ -64,11 +109,15 @@ tidak disamakan dengan tema lain di luar skill ini.
 4. Catatan produksi (topik, gaya, manuver yang sudah terpakai)
    disimpan lokal di komputer Muse yang menjalankan skill ini,
    bukan di repo.
-5. Voiceover: utama Google AI Studio Speech Playground lewat login
-   browser, tanpa API key. Piper dan edge-tts hanya cadangan karena
-   dinilai terlalu kaku. Bila API, Gemini saja. Sebelum voiceover
-   penuh, tanya suara pria atau wanita per use case, putarkan contoh
-   dari folder katalog-suara, Buu setujui dulu baru generate penuh.
+5. Voiceover produksi wajib Google AI Studio Speech Playground
+   lewat login browser, tanpa API key. Piper dan edge-tts dilarang
+   dipakai sebagai pengganti diam-diam karena dinilai terlalu
+   kaku. Kalau browser tidak bisa dibuka, berhenti dan lapor ke
+   Buu. Cadangan hanya boleh bila Buu menyetujui khusus untuk
+   produksi itu, dan hasilnya wajib dilabeli uji voiceover
+   cadangan. Bila API, Gemini saja. Sebelum voiceover penuh, tanya
+   suara pria atau wanita per use case, putarkan contoh dari
+   folder katalog-suara, Buu setujui dulu baru generate penuh.
 6. Tidak ada rahasia di repo atau zip: kata sandi, token, dan
    client_secret masuk lewat formulir aman Muse ke Secure Vault,
    tidak pernah lewat chat atau berkas biasa.
@@ -77,8 +126,10 @@ tidak disamakan dengan tema lain di luar skill ini.
 
 ## Aturan keras khusus
 
-- Durasi standar terkunci 60 detik semua format. Ubah hanya bila
-  Buu perintah.
+- Durasi uang, komedi, dan VS terkunci 60 detik. Format cerita
+  durasi mengikuti isi dan keinginan Buu.
+- Render uji boleh fps rendah hanya bila Buu bilang uji coba.
+  Tanpa perintah itu, jangan menurunkan fps sendiri.
 - Wajib tanya format dan topik dulu. Produksi tanpa bertanya adalah
   kesalahan.
 - Mesin render disiapkan lokal di komputer Muse yang menjalankan
