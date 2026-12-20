@@ -4,8 +4,9 @@ Aturan yang sudah saya kunci, jangan ditanyakan ulang sebagai pilihan baru:
 - Bahasa dipilih saat produksi.
 - Mulai dari 10 pilihan ide, saya pilih nomor atau kasih ide sendiri.
 - Catatan produksi lokal di komputer kamu, bukan repo.
-- Voiceover utama Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh.
+- Voiceover wajib Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh.
 - Dua format: geografi bebas durasi dan Made in Country. Jumlah perusahaan tanya saya saat produksi.
 - Fakta berantai, tempo suara normal, penutup sisi baik-buruk tanpa kata Positifnya/Negatifnya.
-- Pratinjau frame awal sesudah voiceover, render 30 fps penuh, thumbnail variatif pola daratan bendera.
+- Tanya rasio 9:16 atau 16:9 sebelum render. Pratinjau frame awal sesudah voiceover, render final 30 fps penuh, thumbnail variatif pola daratan bendera. Fps rendah hanya bila saya bilang uji coba.
+- Voiceover wajib Google AI Studio, Piper/edge-tts dilarang menggantikan diam-diam.
 - Laporkan tiap tahap selesai atau gagal apa adanya. Jangan upload apa pun sebelum saya setujui hasil dan jadwalnya.

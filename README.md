@@ -15,18 +15,25 @@ zip instalasi untuk Muse yang tidak bisa membuka repo.
 | Skill | Isi |
 |---|---|
 | `youtube-musik` | Produksi channel musik YouTube dari nol, alur 12 langkah |
-| `stikman` | Video stikman 60 detik, tiga format: uang, komedi, VS, plus gaya pantai malam |
-| `parking-tutorial` | Tutorial manuver parkir, standar 25 detik (15-35) |
-| `konten-animasi` | Animasi 9:16, 60 detik, gaya 1-29 dari gambar referensi |
-| `cerita-seram` | Cerita seram siluet wayang 9:16, dua babak jeda voiceover |
-| `ath-map` | Video peta geografi bebas durasi dan Made in Country |
+| `stikman` | Video stikman empat format: uang, komedi, VS (60 detik), cerita (kategori awalan, durasi mengikuti isi) |
+| `parking-tutorial` | Tutorial manuver parkir, standar 25 detik (15-35), rasio ditanyakan |
+| `konten-animasi` | Animasi 60 detik, gaya 1-29, rasio 9:16 atau 16:9 ditanyakan |
+| `cerita-seram` | Cerita seram khusus fiksi horor siluet wayang, dua babak, rasio ditanyakan |
+| `ath-map` | Video peta geografi bebas durasi dan Made in Country, rasio ditanyakan |
 | `multiplatform` | Satu video untuk YouTube, TikTok, Facebook |
 | `katalog-suara` | Sepuluh contoh suara dan aturan voiceover bersama |
 
-Aturan bersama skill non-musik: bahasa dipilih saat produksi, mulai
-dari 10 pilihan ide, catatan produksi lokal bukan repo, voiceover
-utama Google AI Studio lewat login browser tanpa API key dengan
-contoh suara disetujui dulu.
+Aturan bersama skill produksi non-musik (stikman, cerita-seram,
+konten-animasi, parking-tutorial, ath-map): bahasa dipilih saat
+produksi, mulai dari 10 pilihan ide, rasio 9:16 atau 16:9 wajib
+ditanyakan sebelum render dan komposisi/caption/thumbnail
+menyesuaikan sejak awal, catatan produksi lokal bukan repo.
+Voiceover wajib Google AI Studio lewat login browser tanpa API
+key, contoh suara dari katalog disetujui dulu; Piper/edge-tts
+dilarang menggantikan diam-diam, hanya cadangan uji yang
+dinyatakan terang dan disetujui Buu. Fps rendah hanya bila Buu
+bilang uji coba. youtube-musik mendatar bawaannya, katalog-suara
+tanpa gambar, multiplatform mengikuti rasio video utama.
 
 ## Cara pasang dari repo
 

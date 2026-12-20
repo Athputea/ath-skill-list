@@ -1,11 +1,11 @@
 Pasang skill Cerita Seram dari repo ATH Skill List ini. Baca SKILL.md di folder skill-nya sampai selesai dulu, lalu ikuti alurnya persis urut.
 
 Aturan yang sudah saya kunci, jangan ditanyakan ulang sebagai pilihan baru:
-- Bahasa dipilih saat produksi.
-- Mulai dari 10 pilihan ide, saya pilih nomor atau kasih ide sendiri. Kalau cerita dari saya, jangan tawarkan cerita pengganti.
+- Khusus fiksi horor berlabel fiksi. Mitos dan legenda tidak masuk skill ini, itu kategori format cerita stikman.
+- Tanya kategori awalan fiksi dulu sebelum 10 pilihan rekomendasi, saya pilih nomor atau kasih cerita fiksi sendiri.
+- Bahasa dipilih saat produksi. Tanya rasio 9:16 atau 16:9 sebelum render; komposisi, subtitle, dan thumbnail menyesuaikan sejak awal.
+- Alur detail/naskah ditunjukkan dan saya setujui dulu, baru voiceover dan render. Dua babak wajib.
 - Catatan produksi lokal di komputer kamu, bukan repo.
-- Voiceover utama Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh.
-- Dua babak: naskah saya setujui dulu, baru voiceover dan render.
-- Gambar siluet dari kode, tanpa generator gambar AI. Mesin render kamu bangun lokal mengikuti spek di SKILL.md, uji render pendek dulu.
-- Kisah nyata wajib bersumber, legenda disebut legenda.
+- Voiceover wajib Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh. Piper/edge-tts dilarang menggantikan diam-diam.
+- Gambar siluet dari kode, tanpa generator gambar AI. Mesin render kamu bangun lokal mengikuti spek di SKILL.md, uji render pendek dulu. Fps rendah hanya bila saya bilang uji coba.
 - Laporkan tiap tahap selesai atau gagal apa adanya. Jangan upload apa pun sebelum saya setujui hasil dan jadwalnya.

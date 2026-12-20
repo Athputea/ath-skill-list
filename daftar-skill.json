@@ -1,5 +1,5 @@
 {
-  "versi": 5,
+  "versi": 6,
   "diperbarui": "2026-12-20",
   "catatan": "Daftar skill ATH. Skill buatan sendiri ada di folder skills/ repo ini, skill luar cukup link GitHub. Muse membaca daftar ini sebelum memasang. Update dengan mengedit file ini dan menaikkan versi, tanpa upload ulang zip.",
   "skill": [
@@ -69,50 +69,50 @@
       "nama": "stikman",
       "sumber": "repo:skills/stikman",
       "status": "wajib",
-      "versi_skill": "1.2.0",
-      "catatan": "Video stikman empat format uang, komedi, VS (60 detik) dan cerita (durasi mengikuti isi), plus gaya pantai malam. Prompt membuat cerita, alur detail per babak sebelum render, voiceover wajib Google AI Studio. Wajib tanya format dan topik dulu. Baca skills/stikman/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.3.0",
+      "catatan": "Video stikman empat format uang, komedi, VS (60 detik) dan cerita (kategori awalan dulu sebelum 10 pilihan rekomendasi, durasi mengikuti isi). Rasio 9:16 atau 16:9 wajib ditanyakan sebelum render. Alur detail per babak sebelum render, voiceover wajib Google AI Studio, batasan mesin flat vector tertulis. Baca skills/stikman/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "parking-tutorial",
       "sumber": "repo:skills/parking-tutorial",
       "status": "wajib",
-      "versi_skill": "1.0.0",
-      "catatan": "Tutorial manuver parkir standar 25 detik rentang 15-35. Baca skills/parking-tutorial/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.1.0",
+      "catatan": "Tutorial manuver parkir standar 25 detik rentang 15-35, rasio 9:16 atau 16:9 wajib ditanyakan sebelum render, voiceover wajib Google AI Studio. Baca skills/parking-tutorial/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "konten-animasi",
       "sumber": "repo:skills/konten-animasi",
       "status": "wajib",
-      "versi_skill": "1.1.0",
-      "catatan": "Animasi 9:16 60 detik, gaya 1-29 dari referensi-gaya, plus referensi explainer motion graphics dan prompt generator luar. Baca skills/konten-animasi/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.2.0",
+      "catatan": "Animasi 60 detik, gaya 1-29 dari referensi-gaya, rasio 9:16 atau 16:9 wajib ditanyakan sebelum render, voiceover wajib Google AI Studio, plus referensi explainer motion graphics dan prompt generator luar. Baca skills/konten-animasi/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "ath-map",
       "sumber": "repo:skills/ath-map",
       "status": "wajib",
-      "versi_skill": "1.0.0",
-      "catatan": "Video peta geografi bebas durasi dan Made in Country, render 30 fps penuh. Mesin render disiapkan lokal. Baca skills/ath-map/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.1.0",
+      "catatan": "Video peta geografi bebas durasi dan Made in Country, rasio 9:16 atau 16:9 wajib ditanyakan sebelum render, render final 30 fps penuh, voiceover wajib Google AI Studio. Mesin render disiapkan lokal. Baca skills/ath-map/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "multiplatform",
       "sumber": "repo:skills/multiplatform",
       "status": "wajib",
-      "versi_skill": "1.0.0",
-      "catatan": "Satu video YouTube/TikTok/Facebook. Upload otomatis YouTube dan Facebook Page OAuth, TikTok paket siap salin. Baca skills/multiplatform/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.1.0",
+      "catatan": "Satu video YouTube/TikTok/Facebook mengikuti rasio video utama. Upload otomatis YouTube dan Facebook Page OAuth, TikTok paket siap salin. Baca skills/multiplatform/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "katalog-suara",
       "sumber": "repo:skills/katalog-suara",
       "status": "wajib",
-      "versi_skill": "1.0.0",
-      "catatan": "Sepuluh contoh WAV dan aturan voiceover bersama. Kebutuhan instalasi skill yang memakai voiceover. Baca skills/katalog-suara/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.1.0",
+      "catatan": "Sepuluh contoh WAV dan aturan voiceover bersama: wajib Google AI Studio, Piper/edge-tts dilarang menggantikan diam-diam. Kebutuhan instalasi skill yang memakai voiceover. Baca skills/katalog-suara/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "cerita-seram",
       "sumber": "repo:skills/cerita-seram",
       "status": "wajib",
-      "versi_skill": "1.0.0",
-      "catatan": "Cerita seram siluet wayang 9:16 satu cerita utuh, dua babak jeda voiceover, gambar dari kode, spek bangun mesin render lokal di SKILL.md. Baca skills/cerita-seram/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.1.0",
+      "catatan": "Cerita seram khusus fiksi horor berlabel fiksi, siluet wayang, kategori awalan sebelum 10 pilihan rekomendasi, rasio 9:16 atau 16:9 wajib ditanyakan sebelum render, dua babak jeda voiceover, voiceover wajib Google AI Studio, batasan mesin flat vector tertulis, spek bangun mesin render lokal di SKILL.md. Mitos/legenda masuk format cerita stikman. Baca skills/cerita-seram/SKILL.md dan PROMPT-PASANG.txt."
     }
   ]
 }

@@ -14,7 +14,9 @@ konten sama. Yang beda paket upload-nya per platform.
 2. Sesudah video jadi, Muse tanya Buu mau posting ke platform mana
    saja. Jangan langsung membuat tiga paket.
 3. Paket hanya dibuat untuk platform pilihan Buu.
-4. Cek file terhadap batas platform pilihan: durasi, rasio 9:16,
+4. Cek file terhadap batas platform pilihan: durasi, rasio video
+   utama apa adanya (9:16 atau 16:9 pilihan Buu saat produksi,
+   jangan dipotong atau diubah di tahap ini),
    audio, tidak ada watermark platform lain, teks aman dari tombol
    platform pilihan.
 5. Satu halaman rencana ditunjukkan, satu persetujuan Buu untuk
@@ -92,11 +94,15 @@ dilempar ke Buu.
 4. Catatan produksi (topik, gaya, manuver yang sudah terpakai)
    disimpan lokal di komputer Muse yang menjalankan skill ini,
    bukan di repo.
-5. Voiceover: utama Google AI Studio Speech Playground lewat login
-   browser, tanpa API key. Piper dan edge-tts hanya cadangan karena
-   dinilai terlalu kaku. Bila API, Gemini saja. Sebelum voiceover
-   penuh, tanya suara pria atau wanita per use case, putarkan contoh
-   dari folder katalog-suara, Buu setujui dulu baru generate penuh.
+5. Voiceover wajib Google AI Studio Speech Playground lewat login
+   browser, tanpa API key, suara dipilih dari katalog-suara.
+   Sebelum voiceover penuh, tanya suara pria atau wanita per use
+   case, putarkan contohnya, Buu setujui dulu baru generate penuh.
+   Piper dan edge-tts dilarang menggantikan diam-diam karena
+   dinilai terlalu kaku; hanya boleh sebagai cadangan uji yang
+   dinyatakan terang dan disetujui Buu, hasilnya dilabeli uji
+   voiceover cadangan. Kalau browser tidak bisa dibuka, berhenti
+   dan lapor. Bila API, Gemini saja.
 6. Tidak ada rahasia di repo atau zip: kata sandi, token, dan
    client_secret masuk lewat formulir aman Muse ke Secure Vault,
    tidak pernah lewat chat atau berkas biasa.

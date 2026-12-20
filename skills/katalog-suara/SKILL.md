@@ -12,10 +12,13 @@ Storyteller, Professional), masing-masing pria dan wanita.
 
 ## Aturan voiceover
 
-1. Jalur utama Google AI Studio Speech Playground lewat login
-   browser, tanpa API key.
-2. Piper dan edge-tts hanya cadangan, dinilai Buu terlalu kaku.
-   Bila API, Gemini saja.
+1. Voiceover wajib Google AI Studio Speech Playground lewat
+   login browser, tanpa API key.
+2. Piper dan edge-tts dilarang menggantikan diam-diam, dinilai
+   Buu terlalu kaku; hanya cadangan uji yang dinyatakan terang
+   dan disetujui Buu, hasilnya dilabeli uji voiceover cadangan.
+   Kalau browser tidak bisa dibuka, berhenti dan lapor. Bila
+   API, Gemini saja.
 3. Sebelum voiceover penuh: tanya Buu suara pria atau wanita untuk
    use case-nya, putarkan contoh dari katalog ini, Buu setujui dulu.
 4. Tempo normal. Durasi dikejar dengan naskah lebih panjang, bukan
@@ -33,11 +36,15 @@ Storyteller, Professional), masing-masing pria dan wanita.
 4. Catatan produksi (topik, gaya, manuver yang sudah terpakai)
    disimpan lokal di komputer Muse yang menjalankan skill ini,
    bukan di repo.
-5. Voiceover: utama Google AI Studio Speech Playground lewat login
-   browser, tanpa API key. Piper dan edge-tts hanya cadangan karena
-   dinilai terlalu kaku. Bila API, Gemini saja. Sebelum voiceover
-   penuh, tanya suara pria atau wanita per use case, putarkan contoh
-   dari folder katalog-suara, Buu setujui dulu baru generate penuh.
+5. Voiceover wajib Google AI Studio Speech Playground lewat login
+   browser, tanpa API key, suara dipilih dari katalog-suara.
+   Sebelum voiceover penuh, tanya suara pria atau wanita per use
+   case, putarkan contohnya, Buu setujui dulu baru generate penuh.
+   Piper dan edge-tts dilarang menggantikan diam-diam karena
+   dinilai terlalu kaku; hanya boleh sebagai cadangan uji yang
+   dinyatakan terang dan disetujui Buu, hasilnya dilabeli uji
+   voiceover cadangan. Kalau browser tidak bisa dibuka, berhenti
+   dan lapor. Bila API, Gemini saja.
 6. Tidak ada rahasia di repo atau zip: kata sandi, token, dan
    client_secret masuk lewat formulir aman Muse ke Secure Vault,
    tidak pernah lewat chat atau berkas biasa.

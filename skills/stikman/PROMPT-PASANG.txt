@@ -2,9 +2,13 @@ Pasang skill Stikman dari repo ATH Skill List ini. Baca SKILL.md di folder skill
 
 Aturan yang sudah saya kunci, jangan ditanyakan ulang sebagai pilihan baru:
 - Bahasa dipilih saat produksi.
-- Mulai dari 10 pilihan ide, saya pilih nomor atau kasih ide sendiri.
+- Tanya format dulu: uang, komedi, VS, atau cerita. Tiga format pertama standar 60 detik, cerita durasi mengikuti isi.
+- Bila format cerita, tanya kategori awalan dulu sebelum 10 pilihan rekomendasi: mitos dan legenda, cerita rakyat, sejarah, misteri, horor ringan, kehidupan desa dan nelayan, fantasi petualangan, fakta unik jadi cerita, atau bebas saya tentukan sendiri.
+- Mulai dari 10 pilihan ide sesuai format/kategori, saya pilih nomor atau kasih ide/cerita sendiri. Alur detail per babak ditunjukkan sebelum render.
+- Tanya rasio 9:16 atau 16:9 sebelum render; komposisi, caption, dan thumbnail menyesuaikan sejak awal.
+- Mitos, cerita rakyat, dan sejarah wajib cek sumber, legenda disebut legenda.
 - Catatan produksi lokal di komputer kamu, bukan repo.
-- Voiceover utama Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh.
-- Tiga format: uang, komedi, VS. Standar 60 detik semua format, komedi diperpanjang beberapa babak.
+- Voiceover wajib Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh. Piper/edge-tts dilarang menggantikan diam-diam.
+- Render fps rendah hanya bila saya bilang uji coba.
 - Wajib tanya saya mau format dan topik apa dulu, jangan langsung render.
 - Laporkan tiap tahap selesai atau gagal apa adanya. Jangan upload apa pun sebelum saya setujui hasil dan jadwalnya.

@@ -4,6 +4,7 @@ Aturan yang sudah saya kunci, jangan ditanyakan ulang sebagai pilihan baru:
 - Bahasa dipilih saat produksi.
 - Mulai dari 10 pilihan ide, saya pilih nomor atau kasih ide sendiri.
 - Catatan produksi lokal di komputer kamu, bukan repo.
-- Voiceover utama Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh.
-- Standar 25 detik, rentang 15-35 detik. Satu video satu manuver.
+- Voiceover wajib Google AI Studio lewat login browser tanpa API key. Tanya pria atau wanita, putarkan contoh dari katalog-suara, saya setujui dulu baru voiceover penuh.
+- Standar 25 detik, rentang 15-35 detik. Satu video satu manuver. Tanya rasio 9:16 atau 16:9 sebelum render.
+- Voiceover wajib Google AI Studio, Piper/edge-tts dilarang menggantikan diam-diam. Fps rendah hanya bila saya bilang uji coba.
 - Laporkan tiap tahap selesai atau gagal apa adanya. Jangan upload apa pun sebelum saya setujui hasil dan jadwalnya.

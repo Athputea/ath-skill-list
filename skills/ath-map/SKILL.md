@@ -1,6 +1,6 @@
 ---
 name: ath-map
-description: Video peta ATH vertikal, dua format geografi bebas durasi dan Made in Country daftar perusahaan. Pakai saat Buu minta video peta negara, fakta geografi, atau daftar perusahaan dari satu negara.
+description: Video peta ATH, rasio 9:16 atau 16:9 ditanyakan sebelum render, dua format geografi bebas durasi dan Made in Country daftar perusahaan. Pakai saat Buu minta video peta negara, fakta geografi, atau daftar perusahaan dari satu negara.
 ---
 
 # ATH Map
@@ -41,7 +41,10 @@ lain.
 
 1. Kasih 10 pilihan ide negara atau topik. Buu pilih nomor atau
    kasih ide sendiri, lalu pilih fakta pendamping yang mau digabung.
-2. Tanya bahasa produksi. Usulkan durasi mengikuti isi, Buu putuskan.
+2. Tanya bahasa produksi dan rasio 9:16 atau 16:9 sebelum
+   render; komposisi peta, caption, dan thumbnail menyesuaikan
+   rasio sejak awal, bukan dipotong sesudah jadi. Usulkan durasi
+   mengikuti isi, Buu putuskan.
 3. Tulis naskah fakta berantai, tunjukkan ke Buu, tunggu setuju.
 4. Voiceover sesuai aturan bersama, contoh suara disetujui dulu.
 5. Sesudah voiceover jadi, buat pratinjau frame pembuka untuk
@@ -50,8 +53,9 @@ lain.
    semua video. Satu pola yang disetujui: daratan negara sorotan
    diisi pola benderanya mengikuti bentuk wilayah, judul besar
    tetap terlihat. Pola lain bergantian supaya tidak monoton.
-7. Render penuh 30 fps asli, tanpa frame blending, walau lebih
-   lama. Periksa zoom halus, label terbaca, panah dan jarak sesuai
+7. Render sesuai rasio pilihan Buu, penuh 30 fps asli, tanpa
+   frame blending, walau lebih lama. Fps rendah hanya bila Buu
+   bilang uji coba. Periksa zoom halus, label terbaca, panah dan jarak sesuai
    angka naskah.
 8. Paket upload disiapkan atau serahkan ke skill multiplatform.
 9. Catat negara dan fakta terpakai di catatan produksi lokal.
@@ -67,11 +71,15 @@ lain.
 4. Catatan produksi (topik, gaya, manuver yang sudah terpakai)
    disimpan lokal di komputer Muse yang menjalankan skill ini,
    bukan di repo.
-5. Voiceover: utama Google AI Studio Speech Playground lewat login
-   browser, tanpa API key. Piper dan edge-tts hanya cadangan karena
-   dinilai terlalu kaku. Bila API, Gemini saja. Sebelum voiceover
-   penuh, tanya suara pria atau wanita per use case, putarkan contoh
-   dari folder katalog-suara, Buu setujui dulu baru generate penuh.
+5. Voiceover wajib Google AI Studio Speech Playground lewat login
+   browser, tanpa API key, suara dipilih dari katalog-suara.
+   Sebelum voiceover penuh, tanya suara pria atau wanita per use
+   case, putarkan contohnya, Buu setujui dulu baru generate penuh.
+   Piper dan edge-tts dilarang menggantikan diam-diam karena
+   dinilai terlalu kaku; hanya boleh sebagai cadangan uji yang
+   dinyatakan terang dan disetujui Buu, hasilnya dilabeli uji
+   voiceover cadangan. Kalau browser tidak bisa dibuka, berhenti
+   dan lapor. Bila API, Gemini saja.
 6. Tidak ada rahasia di repo atau zip: kata sandi, token, dan
    client_secret masuk lewat formulir aman Muse ke Secure Vault,
    tidak pernah lewat chat atau berkas biasa.
@@ -80,7 +88,11 @@ lain.
 
 ## Aturan keras khusus
 
-- Render standar 30 fps penuh.
+- Render final standar 30 fps penuh; fps rendah hanya uji coba
+  atas perintah Buu.
+- Rasio 9:16 atau 16:9 wajib ditanyakan sebelum render.
+- Voiceover wajib Google AI Studio; Piper/edge-tts dilarang
+  menggantikan diam-diam.
 - Tanpa kata "Positifnya" dan "Negatifnya" di narasi.
 - Pratinjau frame awal sesudah voiceover wajib sebelum render penuh.
 - Thumbnail variatif, jangan pola sama terus.
