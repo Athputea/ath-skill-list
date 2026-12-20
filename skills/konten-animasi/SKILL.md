@@ -32,6 +32,23 @@ jangan memilih gaya sendiri.
 8. Paket upload disiapkan atau serahkan ke skill multiplatform.
 9. Catat gaya dan topik terpakai di catatan produksi lokal.
 
+## Referensi gaya dan prompt
+
+- **Explainer motion graphics 2D**: satu judul dan durasi jadi
+  rangkaian klip pendek flat vector, tanpa teks, logo, dan
+  watermark di gambar. Di skill ini pola itu diterjemahkan ke
+  mesin kode lokal: adegan flat per poin naskah, teks hanya dari
+  caption yang disetujui, bukan bawaan gambar.
+- Prompt berikut hanya referensi gaya untuk generator video atau
+  gambar di luar Muse, bukan janji render lokal: drama series
+  per adegan 10 detik, motion control mengganti karakter dari
+  video referensi, foto jadul gaya 1980-an, mukbang sinematik,
+  suasana pagi desa, dan jalan taman sinematik. Bila Buu mau
+  memakainya, Muse menyiapkan prompt-nya dalam kotak kode dan
+  Buu yang menjalankan di layanan pilihannya; hasil generate
+  jangan diklaim buatan mesin lokal.
+- Prompt affiliate tidak masuk skill ini.
+
 ## Aturan bersama skill ATH
 
 1. Bahasa dipilih Buu saat produksi, jangan diasumsikan.

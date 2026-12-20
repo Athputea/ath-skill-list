@@ -19,6 +19,21 @@ tidak disamakan dengan tema lain di luar skill ini.
    misalnya bakat lawan kerja keras lawan konsistensi. Topik bebas,
    tidak hanya uang.
 
+## Gaya dan contoh adegan
+
+- **Pantai malam**: stikman gambar tangan 2D di tepi pantai malam,
+  bulan besar, ombak pelan, pasir gelap, satu pohon atau perahu
+  sebagai siluet pendamping. Versi aslinya tanpa voiceover dan
+  tanpa musik, teks di layar sebagai pengganti cerita. Di skill
+  ini gaya itu dipakai sebagai bahan visual untuk format mana pun:
+  mesin kode ATH menggambar latar, bulan, dan ombak, tokoh
+  stikman bergerak di atasnya. Bila Buu mau tanpa suara, durasi
+  mengikuti adegan; bila masuk format 60 detik, voiceover dan
+  aturan format tetap berlaku. Teks placeholder jangan sampai
+  ikut ter-render, ganti dengan teks cerita yang disetujui.
+- Gaya lain boleh diusulkan Muse sebagai pilihan, Buu yang
+  memutuskan. Jangan mengunci satu gaya untuk semua video.
+
 ## Alur produksi
 
 1. Tanya Buu mau format apa dan topik apa. Jangan memilih sendiri

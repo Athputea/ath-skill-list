@@ -15,9 +15,10 @@ zip instalasi untuk Muse yang tidak bisa membuka repo.
 | Skill | Isi |
 |---|---|
 | `youtube-musik` | Produksi channel musik YouTube dari nol, alur 12 langkah |
-| `stikman` | Video stikman 60 detik, tiga format: uang, komedi, VS |
+| `stikman` | Video stikman 60 detik, tiga format: uang, komedi, VS, plus gaya pantai malam |
 | `parking-tutorial` | Tutorial manuver parkir, standar 25 detik (15-35) |
 | `konten-animasi` | Animasi 9:16, 60 detik, gaya 1-29 dari gambar referensi |
+| `cerita-seram` | Cerita seram siluet wayang 9:16, dua babak jeda voiceover |
 | `ath-map` | Video peta geografi bebas durasi dan Made in Country |
 | `multiplatform` | Satu video untuk YouTube, TikTok, Facebook |
 | `katalog-suara` | Sepuluh contoh suara dan aturan voiceover bersama |
@@ -45,6 +46,11 @@ Isi zip sama dengan isi repo, tanpa folder .git.
 Ubah file skill di foldernya, naikkan versi di `daftar-skill.json`,
 lalu commit. Muse yang sudah terpasang cukup disuruh cek update
 skill dari repo ini.
+
+Belum masuk paket: Xentra (alur Gemini mode Tugas belum tuntas
+dibahas dan uji unggahnya belum berhasil) dan prompt affiliate.
+Prompt yang butuh generator video berbayar hanya dicatat sebagai
+referensi gaya di skill terkait, bukan render lokal.
 
 Repo ini publik supaya Muse baru bisa membaca tanpa login. Isinya
 hanya skill dan daftar link, tidak ada kata sandi, token, atau data

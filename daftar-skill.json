@@ -1,5 +1,5 @@
 {
-  "versi": 3,
+  "versi": 4,
   "diperbarui": "2026-12-20",
   "catatan": "Daftar skill ATH. Skill buatan sendiri ada di folder skills/ repo ini, skill luar cukup link GitHub. Muse membaca daftar ini sebelum memasang. Update dengan mengedit file ini dan menaikkan versi, tanpa upload ulang zip.",
   "skill": [
@@ -69,8 +69,8 @@
       "nama": "stikman",
       "sumber": "repo:skills/stikman",
       "status": "wajib",
-      "versi_skill": "1.0.0",
-      "catatan": "Video stikman 60 detik tiga format uang, komedi, VS. Wajib tanya format dan topik dulu. Baca skills/stikman/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.1.0",
+      "catatan": "Video stikman 60 detik tiga format uang, komedi, VS, plus gaya pantai malam. Wajib tanya format dan topik dulu. Baca skills/stikman/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "parking-tutorial",
@@ -83,8 +83,8 @@
       "nama": "konten-animasi",
       "sumber": "repo:skills/konten-animasi",
       "status": "wajib",
-      "versi_skill": "1.0.0",
-      "catatan": "Animasi 9:16 60 detik, gaya 1-29 dari referensi-gaya di folder skill. Baca skills/konten-animasi/SKILL.md dan PROMPT-PASANG.txt."
+      "versi_skill": "1.1.0",
+      "catatan": "Animasi 9:16 60 detik, gaya 1-29 dari referensi-gaya, plus referensi explainer motion graphics dan prompt generator luar. Baca skills/konten-animasi/SKILL.md dan PROMPT-PASANG.txt."
     },
     {
       "nama": "ath-map",
@@ -106,6 +106,13 @@
       "status": "wajib",
       "versi_skill": "1.0.0",
       "catatan": "Sepuluh contoh WAV dan aturan voiceover bersama. Kebutuhan instalasi skill yang memakai voiceover. Baca skills/katalog-suara/SKILL.md dan PROMPT-PASANG.txt."
+    },
+    {
+      "nama": "cerita-seram",
+      "sumber": "repo:skills/cerita-seram",
+      "status": "wajib",
+      "versi_skill": "1.0.0",
+      "catatan": "Cerita seram siluet wayang 9:16 satu cerita utuh, dua babak jeda voiceover, gambar dari kode, spek bangun mesin render lokal di SKILL.md. Baca skills/cerita-seram/SKILL.md dan PROMPT-PASANG.txt."
     }
   ]
 }
