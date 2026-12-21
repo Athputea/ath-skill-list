@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Upload video ke YouTube lewat OAuth, bisa terjadwal.
 
-Upload hanya sesudah Buu memeriksa hasil render dan menyetujui.
+Upload hanya sesudah pengguna memeriksa hasil render dan menyetujui.
 Jadwal memakai publishAt, video naik sebagai private dulu.
 
 Contoh:

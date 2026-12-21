@@ -2,7 +2,7 @@
 """Unduh stok footage Drive ke folder lokal, hanya yang baru.
 
 Drive hanya gudang stok footage. Render selalu memakai salinan lokal.
-Penyegaran hanya atas perintah Buu: download stok footage terbaru.
+Penyegaran hanya atas perintah pengguna: download stok footage terbaru.
 Berkas yang sudah ada lokal dengan ukuran sama tidak diunduh ulang.
 
 Contoh:

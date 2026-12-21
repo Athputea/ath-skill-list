@@ -1,6 +1,6 @@
 # Tutorial OAuth Drive dan YouTube
 
-Tutorial ini untuk Buu yang belum punya client_id dan client_secret.
+Tutorial ini untuk pengguna yang belum punya client_id dan client_secret.
 Muse memandu satu tahap per pesan, jangan melompat. Gambar alurnya ada
 di tutorial-oauth.svg, diagram buatan sendiri, bukan tangkapan layar
 Google.
@@ -45,7 +45,7 @@ Google.
 ## Tahap 5: Masukkan data lewat formulir aman
 
 Jangan tempel client_secret di chat. Muse menampilkan formulir aman,
-Buu isi client_id dan client_secret di situ. Muse menyimpannya
+Pengguna isi client_id dan client_secret di situ. Muse menyimpannya
 sebagai berkas JSON lokal izin 600 di folder rahasia, di luar zip
 skill, dan tidak pernah menampilkannya kembali.
 
@@ -53,7 +53,7 @@ skill, dan tidak pernah menampilkannya kembali.
 
 1. Muse membuat link persetujuan:
    `python3 scripts/google_oauth.py auth-url`
-2. Buu buka link itu, login dengan akun yang mau disambungkan,
+2. Pengguna buka link itu, login dengan akun yang mau disambungkan,
    setujui izin Drive dan YouTube.
 3. Browser diarahkan ke alamat yang diawali `http://127.0.0.1/?code=`
    Halaman itu memang tidak bisa dibuka, itu normal.
@@ -72,7 +72,7 @@ skill, dan tidak pernah menampilkannya kembali.
   Footage, Drive hanya gudang stok footage.
 - Selama aplikasi OAuth berstatus Testing, refresh token kedaluwarsa
   sekitar 7 hari. Bila sambungan putus, Muse kirim link persetujuan
-  baru, Buu setujui lagi, tempel kode lagi. Client tidak perlu
+  baru, pengguna setujui lagi, tempel kode lagi. Client tidak perlu
   dibuat ulang.
 - Kode di alamat 127.0.0.1 hanya bisa dipakai sekali dan cepat
   kedaluwarsa. Bila gagal, minta link baru.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """OAuth Google Drive dan YouTube ala AceFile, sisi server Muse.
 
-Buu membuat client_id/client_secret sekali di Google Cloud dan
+Pengguna membuat client_id/client_secret sekali di Google Cloud dan
 memasukkannya lewat formulir aman Muse. Muse menyimpan pasangan itu
 sebagai berkas JSON lokal izin 600 (client.json), TIDAK di dalam zip
 skill dan tidak pernah ditempel di chat. Skrip ini membuat link

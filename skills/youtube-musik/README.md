@@ -8,7 +8,7 @@ instalasi sampai upload terjadwal.
 1. Upload zip ini ke Muse baru.
 2. Bilang: pasang skill ini.
 3. Muse membaca SKILL.md, memasang alat dan skill tambahan, membuat
-   folder lokal, lalu memandu Buu langkah demi langkah: email channel
+   folder lokal, lalu memandu pengguna langkah demi langkah: email channel
    lewat formulir aman, pilihan identitas channel musik, pembuatan
    channel, penyambungan OAuth Drive dan YouTube.
 4. Sesudah tersambung, Muse langsung menawarkan tiga fitur: Single
@@ -25,7 +25,7 @@ OAuth di dalamnya. Semua rahasia masuk lewat formulir aman Muse.
 - references/tutorial-oauth.md: tutorial OAuth bergambar detail.
 - templates/pengaturan.contoh.json: contoh berkas pengaturan.
 
-## Perintah yang bisa Buu pakai sesudah terpasang
+## Perintah yang bisa pengguna pakai sesudah terpasang
 
 - Download stok footage terbaru
 - Buat cover lagu

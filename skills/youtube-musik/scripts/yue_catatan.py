@@ -53,7 +53,7 @@ def cmd_akun_baru(args):
     print(f"Akun berikutnya: {email}")
     print("Daftarkan di yue.noizai.net. Kata sandi baru khusus akun ini "
           "lewat formulir aman, jangan pilih login tersimpan akun lama. "
-          "Verifikasi email ditunggu dari Buu.")
+          "Verifikasi email ditunggu dari pengguna.")
 
 
 def cmd_akun_jatah(args):

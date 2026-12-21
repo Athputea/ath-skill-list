@@ -1,6 +1,6 @@
 ---
 name: cerita-seram
-description: Video cerita seram fiksi gaya siluet hitam ala wayang, rasio 9:16 atau 16:9 ditanyakan sebelum render, satu cerita utuh dengan voiceover dan subtitle, dua babak dengan jeda menunggu voiceover. Khusus fiksi horor berlabel fiksi. Pakai saat Buu minta cerita seram atau horor siluet.
+description: Video cerita seram fiksi gaya siluet hitam ala wayang, rasio 9:16 atau 16:9 ditanyakan sebelum render, satu cerita utuh dengan voiceover dan subtitle, dua babak dengan jeda menunggu voiceover. Khusus fiksi horor berlabel fiksi. Pakai saat pengguna minta cerita seram atau horor siluet.
 ---
 
 # Cerita Seram ATH
@@ -14,17 +14,17 @@ di tengah bawah, narator voiceover, ambience alam sintetis dan
 musik latar dari pustaka lokal bila ada. Gambar dibuat dengan kode,
 tanpa generator gambar AI dan tanpa kredit.
 
-Durasi mengikuti isi cerita dan keinginan Buu, usulan awal 4-9
+Durasi mengikuti isi cerita dan keinginan pengguna, usulan awal 4-9
 menit untuk cerita utuh. Jangan dipotong jadi 60 detik hanya
 karena skill lain begitu; teaser pendek untuk Shorts/Reels hanya
-bila Buu minta.
+bila pengguna minta.
 
 ## Dua babak
 
 Kerja dibagi dua babak dengan jeda di tengah:
 
 - **Babak A, cerita dan naskah.** Belum ada voiceover. Hasilnya
-  naskah baca yang disetujui Buu. Berhenti dan tunggu.
+  naskah baca yang disetujui pengguna. Berhenti dan tunggu.
 - **Babak B, produksi.** Voiceover sudah ada. Timing subtitle,
   gambar, render, suara, gabung, periksa, kirim.
 
@@ -34,19 +34,19 @@ Jangan melompat ke render sebelum naskah disetujui.
 
 1. Tanya kategori awalan fiksi horor dulu sebelum 10 pilihan
    rekomendasi, misalnya: tempat angker fiksi, benda terkutuk,
-   perjanjian, penunggu, misteri fiksi, atau bebas Buu tentukan
+   perjanjian, penunggu, misteri fiksi, atau bebas pengguna tentukan
    sendiri. Skill ini khusus fiksi horor berlabel fiksi; mitos
    dan legenda tidak masuk sini karena sudah jadi kategori
    format cerita di skill stikman.
 2. Sesudah kategori dipilih, kasih 10 pilihan ide fiksi sesuai
    kategori itu. Tiap ide berisi judul dan satu kalimat isi.
-   Buu pilih nomor atau kasih cerita fiksi sendiri. Jangan
+   pengguna pilih nomor atau kasih cerita fiksi sendiri. Jangan
    mengklaim karangan sebagai kisah nyata, kesaksian, mitos,
    atau legenda.
 3. Tanya bahasa voiceover dan subtitle, rasio 9:16 atau 16:9,
    target durasi mengikuti isi, handle channel yang tampil
    (boleh kosong), dan mau teaser pendek atau tidak. Bila cerita
-   dari Buu, tanya seberapa jauh boleh diubah (setia hanya
+   dari pengguna, tanya seberapa jauh boleh diubah (setia hanya
    dirapikan, dipadatkan boleh memotong dan menggabung, atau
    bebas menambah adegan). Jangan menawarkan cerita pengganti.
 4. Tulis naskah tujuh bagian: pembuka yang langsung mengancam,
@@ -54,15 +54,15 @@ Jangan melompat ke render sebelum naskah disetujui.
    kejadian yang memburuk, puncak, akibat, penutup yang
    meninggalkan tanya. Hook di kalimat pertama, bukan basa-basi.
 5. Tulis dua berkas lokal: naskah produksi (catatan adegan,
-   sumber, keputusan Buu) dan naskah baca bersih untuk voiceover
+   sumber, keputusan pengguna) dan naskah baca bersih untuk voiceover
    (tanpa catatan panggung, angka ditulis seperti dibaca).
-   Tunjukkan ke Buu, tunggu setuju.
+   Tunjukkan ke pengguna, tunggu setuju.
 
 ## Babak B: produksi
 
 1. Voiceover sesuai aturan bersama: tanya pria atau wanita,
    putarkan contoh dari katalog-suara (use case Storyteller
-   biasanya cocok), Buu setujui dulu. Bila Buu merekam sendiri
+   biasanya cocok), pengguna setujui dulu. Bila pengguna merekam sendiri
    atau memberi berkas suara, pakai berkas itu apa adanya.
 2. Timing subtitle dari berkas voiceover final, bukan dari
    perkiraan naskah. Transkripsi lokal boleh memakai model
@@ -74,11 +74,11 @@ Jangan melompat ke render sebelum naskah disetujui.
    Gerakan pelan dan hemat: geser kamera lambat, tokoh melangkah,
    kabut, ranting bergoyang. Seram dari bayangan dan jeda, bukan
    dari gerakan ramai.
-4. Pratinjau frame kunci tiap bagian ditunjukkan ke Buu sebelum
+4. Pratinjau frame kunci tiap bagian ditunjukkan ke pengguna sebelum
    render penuh. Periksa siluet terbaca, subtitle tidak menutup
    tokoh, teks aman dari tombol platform.
-5. Render penuh sesuai rasio pilihan Buu, fps penuh; fps rendah
-   hanya bila Buu bilang uji coba. Suara: voiceover di depan, ambience
+5. Render penuh sesuai rasio pilihan pengguna, fps penuh; fps rendah
+   hanya bila pengguna bilang uji coba. Suara: voiceover di depan, ambience
    sintetis (angin, jangkrik, hujan) di bawahnya, musik latar
    hanya dari pustaka lokal yang hak pakainya jelas, efek
    secukupnya di titik puncak. Jangan memakai lagu atau suara
@@ -112,7 +112,7 @@ workspace-nya sendiri, sekali, lalu dipakai ulang:
   subtitle sebagai teks HTML di tengah bawah.
 - Chromium headless memotret halaman per frame dengan parameter
   waktu, atau canvas direkam langsung; pilih yang tersedia.
-  Resolusi mengikuti rasio pilihan Buu: 1080x1920 untuk 9:16
+  Resolusi mengikuti rasio pilihan pengguna: 1080x1920 untuk 9:16
   atau 1920x1080 untuk 16:9, frame ditulis berurutan.
 - FFmpeg merakit frame jadi video, mencampur voiceover, ambience
   hasil sintesis (noise tersaring untuk angin/hujan, osilator
@@ -127,29 +127,29 @@ workspace-nya sendiri, sekali, lalu dipakai ulang:
 
 ## Aturan bersama skill ATH
 
-1. Bahasa dipilih Buu saat produksi, jangan diasumsikan.
-2. Produksi mulai dari 10 pilihan ide. Buu pilih nomor atau kasih
-   ide sendiri. Jangan langsung render sebelum Buu memilih.
-3. Komentar atau masukan perubahan dari Buu artinya bahas dulu.
-   Kerjakan sesudah pembahasan beres dan Buu memberi perintah buat
-   yang jelas. Ikuti instruksi spesifik Buu apa adanya dulu.
+1. Bahasa dipilih pengguna saat produksi, jangan diasumsikan.
+2. Produksi mulai dari 10 pilihan ide. Pengguna pilih nomor atau kasih
+   ide sendiri. Jangan langsung render sebelum pengguna memilih.
+3. Komentar atau masukan perubahan dari pengguna artinya bahas dulu.
+   Kerjakan sesudah pembahasan beres dan pengguna memberi perintah buat
+   yang jelas. Ikuti instruksi spesifik pengguna apa adanya dulu.
 4. Catatan produksi (topik, gaya, manuver yang sudah terpakai)
    disimpan lokal di komputer Muse yang menjalankan skill ini,
    bukan di repo.
 5. Voiceover wajib Google AI Studio Speech Playground lewat login
    browser, tanpa API key, suara dipilih dari katalog-suara.
    Sebelum voiceover penuh, tanya suara pria atau wanita per use
-   case, putarkan contohnya, Buu setujui dulu baru generate penuh.
+   case, putarkan contohnya, pengguna setujui dulu baru generate penuh.
    Piper dan edge-tts dilarang menggantikan diam-diam karena
    dinilai terlalu kaku; hanya boleh sebagai cadangan uji yang
-   dinyatakan terang dan disetujui Buu, hasilnya dilabeli uji
+   dinyatakan terang dan disetujui pengguna, hasilnya dilabeli uji
    voiceover cadangan. Kalau browser tidak bisa dibuka, berhenti
    dan lapor. Bila API, Gemini saja.
 6. Tidak ada rahasia di repo atau zip: kata sandi, token, dan
    client_secret masuk lewat formulir aman Muse ke Secure Vault,
    tidak pernah lewat chat atau berkas biasa.
-7. Prompt yang akan disalin Buu ditulis dalam kotak kode.
-8. Upload hanya sesudah Buu memeriksa hasil dan menyetujui.
+7. Prompt yang akan disalin pengguna ditulis dalam kotak kode.
+8. Upload hanya sesudah pengguna memeriksa hasil dan menyetujui.
 
 ## Aturan keras khusus
 
@@ -162,8 +162,8 @@ workspace-nya sendiri, sekali, lalu dipakai ulang:
   rasio 9:16 atau 16:9 sebelum render.
 - Voiceover wajib Google AI Studio; Piper/edge-tts dilarang
   menggantikan diam-diam, hanya cadangan uji yang dinyatakan
-  terang dan disetujui Buu.
-- Fps rendah hanya bila Buu bilang uji coba.
+  terang dan disetujui pengguna.
+- Fps rendah hanya bila pengguna bilang uji coba.
 - Gambar dari kode siluet, tanpa generator gambar AI.
 - Mesin render dibangun lokal mengikuti spek di atas. Repo ini
   berisi alur, aturan, dan spek versi ATH.

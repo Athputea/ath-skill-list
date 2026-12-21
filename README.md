@@ -31,7 +31,7 @@ menyesuaikan sejak awal, catatan produksi lokal bukan repo.
 Voiceover wajib Google AI Studio lewat login browser tanpa API
 key, contoh suara dari katalog disetujui dulu; Piper/edge-tts
 dilarang menggantikan diam-diam, hanya cadangan uji yang
-dinyatakan terang dan disetujui Buu. Fps rendah hanya bila Buu
+dinyatakan terang dan disetujui pengguna. Fps rendah hanya bila pengguna
 bilang uji coba. youtube-musik mendatar bawaannya, katalog-suara
 tanpa gambar, multiplatform mengikuti rasio video utama.
 Multiplatform: tiap platform paket upload dibuat sendiri dari nol,
@@ -46,11 +46,15 @@ dipasang. Muse membaca `daftar-skill.json`, membuka folder
 skill-nya, lalu mengikuti SKILL.md dan PROMPT-PASANG.txt di dalamnya.
 Tidak perlu upload zip.
 
+PERINTAH PASANG TEGAS: Perintah "Install skill ini", "pasang skill ini", atau pasang paket ATH Skill List berarti pasang SEKALIGUS semua entri berstatus wajib di `daftar-skill.json`, termasuk skill/alat luar yang hanya tercantum sebagai link: youtube-agent-skill, anti-slop, yt-dlp, dan ffmpeg. Bukan hanya skill di dalam zip/repo. Jangan berhenti di laporan "belum kupasang" untuk entri wajib. Sesudah memasang, buktikan tiap skill/alat luar dengan versi atau perintah ceknya (misalnya `yt-dlp --version` dan `ffmpeg -version`). Entri optional seperti Remotion tetap tanya pengguna dulu. Bila pemasangan satu alat gagal, laporkan kegagalan spesifiknya dan lanjutkan memasang yang lain, jangan diam.
+
 ## Cara pasang dari zip
 
 Upload zip instalasi ke Muse baru, buka folder skill yang mau
 dipasang, lalu salin isi PROMPT-PASANG.txt sebagai perintah pasang.
 Isi zip sama dengan isi repo, tanpa folder .git.
+
+PERINTAH PASANG TEGAS: Perintah "Install skill ini", "pasang skill ini", atau pasang paket ATH Skill List berarti pasang SEKALIGUS semua entri berstatus wajib di `daftar-skill.json`, termasuk skill/alat luar yang hanya tercantum sebagai link: youtube-agent-skill, anti-slop, yt-dlp, dan ffmpeg. Bukan hanya skill di dalam zip/repo. Jangan berhenti di laporan "belum kupasang" untuk entri wajib. Sesudah memasang, buktikan tiap skill/alat luar dengan versi atau perintah ceknya (misalnya `yt-dlp --version` dan `ffmpeg -version`). Entri optional seperti Remotion tetap tanya pengguna dulu. Bila pemasangan satu alat gagal, laporkan kegagalan spesifiknya dan lanjutkan memasang yang lain, jangan diam.
 
 ## Cara update
 

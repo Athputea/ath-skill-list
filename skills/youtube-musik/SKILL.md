@@ -1,12 +1,12 @@
 ---
 name: youtube-musik-skill
-description: Instalasi dan produksi channel musik YouTube dari nol. Muse memasang alat, membuat folder lokal, membantu Buu memilih identitas channel musik, membuatkan channel, menyambungkan OAuth Drive dan YouTube, mengunduh Paket Lagu ala YTMP3 (Single Link, Channel/Playlist, Banyak Link), memecah album per lagu, menawarkan lagu apa adanya atau cover AI Yue, merender video dari footage lokal bebas tema tanpa spektrum, lalu upload terjadwal sesudah Buu memeriksa hasil. Pakai saat Buu bilang pasang skill ini, minta download lagu, buat cover, download stok footage terbaru, render video musik, atau upload ke channel musik.
+description: Instalasi dan produksi channel musik YouTube dari nol. Muse memasang alat, membuat folder lokal, membantu pengguna memilih identitas channel musik, membuatkan channel, menyambungkan OAuth Drive dan YouTube, mengunduh Paket Lagu ala YTMP3 (Single Link, Channel/Playlist, Banyak Link), memecah album per lagu, menawarkan lagu apa adanya atau cover AI Yue, merender video dari footage lokal bebas tema tanpa spektrum, lalu upload terjadwal sesudah pengguna memeriksa hasil. Pakai saat pengguna bilang pasang skill ini, minta download lagu, buat cover, download stok footage terbaru, render video musik, atau upload ke channel musik.
 ---
 
 # YouTube Musik Skill
 
 Skill ini membuat Muse baru bisa menjalankan produksi channel musik
-Buu tanpa Buu menjelaskan ulang. Ikuti 12 langkah instalasi berurutan,
+Pengguna tanpa pengguna menjelaskan ulang. Ikuti 12 langkah instalasi berurutan,
 jangan melompat. Sesudah instalasi selesai, fitur dan perintah langsung
 di bagian bawah bisa dipakai kapan pun.
 
@@ -16,10 +16,10 @@ di bagian bawah bisa dipakai kapan pun.
    data OAuth di dalamnya. Semua rahasia masuk lewat formulir aman
    Muse ke Secure Vault, tidak pernah ditempel di chat, tidak pernah
    ditulis ke berkas biasa, tidak pernah ditampilkan kembali.
-2. Bahasa ke Buu: Bahasa Indonesia, singkat, jelas. Gambar atau daftar
+2. Bahasa ke pengguna: Bahasa Indonesia, singkat, jelas. Gambar atau daftar
    pilihan lebih baik daripada tulisan panjang.
-3. Komentar atau masukan perubahan dari Buu artinya bahas dulu.
-   Kerjakan sesudah pembahasan beres dan Buu memberi perintah buat
+3. Komentar atau masukan perubahan dari pengguna artinya bahas dulu.
+   Kerjakan sesudah pembahasan beres dan pengguna memberi perintah buat
    yang jelas.
 4. Tanpa spektrum audio di video. Judul lagu di atas, footage bergerak,
    itu saja.
@@ -27,24 +27,24 @@ di bagian bawah bisa dipakai kapan pun.
    bahan lihat, tidak dipakai apa adanya. Lencana jumlah lagu di
    thumbnail harus cocok dengan isi video sebenarnya.
 6. Lagu dobel hanya ditandai plus note pemberitahuan. Tidak dihapus
-   otomatis, Buu yang memutuskan. Hasil cover dikecualikan: dua versi
+   otomatis, pengguna yang memutuskan. Hasil cover dikecualikan: dua versi
    cover lagu yang sama bukan dobel.
 7. Drive hanya gudang stok footage. Semua kerja harian lokal: Paket
    Lagu, pecahan lagu, cover, thumbnail, hasil render. Footage yang
    sudah diunduh disimpan lokal dan dipakai ulang. Penyegaran stok
-   hanya atas perintah Buu: download stok footage terbaru.
-8. Upload hanya sesudah Buu memeriksa hasil render dan menyetujui.
+   hanya atas perintah pengguna: download stok footage terbaru.
+8. Upload hanya sesudah pengguna memeriksa hasil render dan menyetujui.
 9. Jujur soal batas: lisensi komersial hasil cover Yue belum tampil
    jelas di situsnya, cover lagu orang lain tetap membawa risiko hak
    lagu aslinya, lagu referensi apa adanya membawa risiko klaim
-   Content ID. Ingatkan Buu sebelum upload, jangan menjanjikan aman.
-10. Channel musik memakai email berbeda dari channel utama Buu.
+   Content ID. Ingatkan pengguna sebelum upload, jangan menjanjikan aman.
+10. Channel musik memakai email berbeda dari channel utama pengguna.
     Jangan mencampur akun, pemulihan, atau AdSense channel eksperimen
     dengan channel utama.
 
-## Langkah 1: Buu upload zip, bilang pasang
+## Langkah 1: pengguna upload zip, bilang pasang
 
-Buu mengirim zip ini dan bilang pasang skill ini. Baca berkas ini
+Pengguna mengirim zip ini dan bilang pasang skill ini. Baca berkas ini
 sampai selesai, lalu jalankan langkah 2 sampai 8 berurutan. Laporkan
 tiap langkah selesai dalam satu atau dua kalimat.
 
@@ -53,18 +53,18 @@ tiap langkah selesai dalam satu atau dua kalimat.
 Alat, periksa lalu pasang yang belum ada:
 
 - Python 3
-- yt-dlp, dipakai tanpa cookies, jangan pernah memakai cookies Buu
+- yt-dlp, dipakai tanpa cookies, jangan pernah memakai cookies pengguna
 - ffmpeg dan ffprobe
 
-Daftar skill terbaru ada di repo Buu, baca dulu sebelum memasang:
+Daftar skill terbaru ada di repo pengguna, baca dulu sebelum memasang:
 https://raw.githubusercontent.com/Athputea/ath-skill-list/main/daftar-skill.json
 Repo: https://github.com/Athputea/ath-skill-list
-Daftar di repo itu yang berlaku. Bila Buu bilang cek update skill,
+Daftar di repo itu yang berlaku. Bila pengguna bilang cek update skill,
 ambil lagi daftar itu, bandingkan nomor versinya dengan yang terakhir
-dipasang, lalu tanya Buu sebelum memasang skill baru. Update daftar
-dilakukan Buu atau AthRiset dengan mengedit daftar-skill.json di repo
+dipasang, lalu tanya pengguna sebelum memasang skill baru. Update daftar
+dilakukan pengguna atau AthRiset dengan mengedit daftar-skill.json di repo
 dan menaikkan versi, tanpa upload ulang zip ini. Bila repo tidak bisa
-diakses, pakai daftar cadangan di bawah dan laporkan ke Buu.
+diakses, pakai daftar cadangan di bawah dan laporkan ke pengguna.
 
 Skill tambahan, pasang langsung tanpa audit ulang karena sudah
 diaudit sebelumnya. Yang ada di GitHub cukup ambil dari link ini,
@@ -76,10 +76,10 @@ tidak dibundel di zip:
 - ffmpeg: https://github.com/FFmpeg/FFmpeg (pasang lewat paket
   sistem bila belum ada, jangan build dari sumber)
 - Remotion optional: https://github.com/remotion-dev/skills
-  Tanya Buu dulu, pasang hanya bila Buu setuju, misalnya untuk lirik
+  Tanya pengguna dulu, pasang hanya bila pengguna setuju, misalnya untuk lirik
   atau judul bergerak.
 
-Bila link berubah atau gagal diakses, laporkan ke Buu, jangan
+Bila link berubah atau gagal diakses, laporkan ke pengguna, jangan
 mengganti repo sendiri.
 
 Skill koleksi yang tidak ada link GitHub-nya sudah dibundel di zip
@@ -106,9 +106,9 @@ Tanyakan dan simpan di berkas pengaturan (lihat
 templates/pengaturan.contoh.json):
 
 - Bawaan render: resolusi (bawaan 1280x720), preset (bawaan
-  veryfast), CRF (bawaan 23). Buu boleh mengubah kapan pun.
-- Domain temp mail Buu untuk rotasi akun Yue, misalnya
-  mail.domainbuu.web.id. Catat sekarang supaya tidak ditanyakan lagi
+  veryfast), CRF (bawaan 23). Pengguna boleh mengubah kapan pun.
+- Domain temp mail pengguna untuk rotasi akun Yue, misalnya
+  mail.contoh-domain.web.id. Catat sekarang supaya tidak ditanyakan lagi
   saat cover.
 
 Folder Drive belum disentuh di langkah ini. Drive baru tersambung di
@@ -116,20 +116,20 @@ langkah 8.
 
 ## Langkah 4: Email channel masuk Secure Vault
 
-Minta Buu memasukkan email dan kata sandi channel musik lewat
+Minta pengguna memasukkan email dan kata sandi channel musik lewat
 formulir aman Muse. Email ini untuk membuat channel, bukan untuk
 OAuth. Jangan minta ditempel di chat.
 
 ## Langkah 5: Login dan cek akun siap
 
 Login di browser memakai login tersimpan dari Secure Vault, dengan
-persetujuan Buu. Periksa akun bisa diakses. Laporkan: akun siap,
+persetujuan pengguna. Periksa akun bisa diakses. Laporkan: akun siap,
 channel dibuat sesudah identitas dipilih. Verifikasi tambahan dari
-Google, misalnya kode atau captcha, tetap Buu yang bereskan.
+Google, misalnya kode atau captcha, tetap pengguna yang bereskan.
 
 ## Langkah 6: Identitas channel musik
 
-Tema channel: musik. Muse menyiapkan pilihan, Buu memilih:
+Tema channel: musik. Muse menyiapkan pilihan, pengguna memilih:
 
 - Nama channel dan handle, periksa ketersediaan handle sebisa
   mungkin dari akun yang sudah login.
@@ -139,21 +139,21 @@ Tema channel: musik. Muse menyiapkan pilihan, Buu memilih:
 - Kategori, bahasa, negara, setelan upload bawaan termasuk pola
   deskripsi berisi daftar lagu dan Timestamp.
 
-Belum ada yang dipasang atau dibuat sebelum Buu memilih. Buu boleh
+Belum ada yang dipasang atau dibuat sebelum pengguna memilih. Pengguna boleh
 minta pilihan diubah.
 
 ## Langkah 7: Buat channel YouTube
 
-Buat channel dengan identitas pilihan Buu, di email channel musik
+Buat channel dengan identitas pilihan pengguna, di email channel musik
 yang berbeda dari channel utama. OAuth dan API tidak bisa membuat
 channel, jadi langkah ini lewat browser dengan login tersimpan.
 Sesudah jadi, laporkan nama dan handle channel-nya.
 
 ## Langkah 8: Sambungkan OAuth Drive dan YouTube
 
-Tanya dulu: Buu sudah punya client_id dan client_secret, atau belum.
+Tanya dulu: pengguna sudah punya client_id dan client_secret, atau belum.
 
-- Sudah punya: Buu masukkan lewat formulir aman. Simpan sebagai
+- Sudah punya: pengguna masukkan lewat formulir aman. Simpan sebagai
   berkas JSON lokal izin 600 di folder rahasia di luar zip, jangan
   ditampilkan.
 - Belum punya: tampilkan tutorial bergambar detail di
@@ -163,8 +163,8 @@ Tanya dulu: Buu sudah punya client_id dan client_secret, atau belum.
 Sesudah data siap:
 
 1. Buat link persetujuan: `python3 scripts/google_oauth.py auth-url`
-2. Buu buka link, login, setujui sendiri.
-3. Browser diarahkan ke alamat 127.0.0.1 berisi kode. Buu tempel
+2. Pengguna buka link, login, setujui sendiri.
+3. Browser diarahkan ke alamat 127.0.0.1 berisi kode. Pengguna tempel
    alamat lengkap itu balik.
 4. Tukar kode: `python3 scripts/google_oauth.py exchange "<tempelan>"`
 5. Verifikasi: `python3 scripts/google_oauth.py verify`
@@ -189,13 +189,13 @@ putus, ulangi langkah persetujuan dengan link baru.
 Sesudah Drive dan YouTube tersambung, langsung tawarkan tiga fitur.
 Tidak ada uji satu lagu dulu.
 
-1. Single Link: Buu kirim satu link video. Tampilkan judul, durasi,
-   views, tanggal upload, lalu unduh Paket Lagu sesudah Buu setuju.
-2. Channel/Playlist: Buu kirim link channel atau playlist. Tampilkan
+1. Single Link: pengguna kirim satu link video. Tampilkan judul, durasi,
+   views, tanggal upload, lalu unduh Paket Lagu sesudah pengguna setuju.
+2. Channel/Playlist: pengguna kirim link channel atau playlist. Tampilkan
    daftar video lengkap dengan judul, durasi, views, tanggal upload.
-   Buu pilih satu, beberapa, atau semua yang memenuhi syarat. Baru
+   pengguna pilih satu, beberapa, atau semua yang memenuhi syarat. Baru
    unduh yang dipilih.
-3. Banyak Link: Buu kirim banyak link sekaligus. Tampilkan data tiap
+3. Banyak Link: pengguna kirim banyak link sekaligus. Tampilkan data tiap
    video, lalu unduh satu per satu dengan jeda wajar.
 
 Skripnya:
@@ -224,12 +224,12 @@ nomor dan judul lagu. Daftar lagu siap terpecah ada di
 daftar-lagu.json.
 
 Lagu dobel ditandai di daftar itu plus note pemberitahuan untuk
-tindakan Buu: dihapus, disimpan, atau dipakai salah satu. Tidak
-dihapus otomatis. Laporkan note itu ke Buu.
+tindakan pengguna: dihapus, disimpan, atau dipakai salah satu. Tidak
+dihapus otomatis. Laporkan note itu ke pengguna.
 
 ## Langkah 11: Persiapan, apa adanya atau cover Yue
 
-Sesudah Paket Lagu lengkap, tanya Buu: lagunya dipakai apa adanya,
+Sesudah Paket Lagu lengkap, tanya pengguna: lagunya dipakai apa adanya,
 atau dibuatkan cover Yue.
 
 Jalur apa adanya: Yue tidak disentuh sama sekali. Langsung ke
@@ -238,10 +238,10 @@ pilihan persiapan di bawah.
 Jalur cover Yue:
 
 1. Tampilkan daftar lagu yang sudah siap terpecah, judul dan durasi.
-   Buu pilih satu atau beberapa. Jangan mengunggah MP3 album utuh.
+   pengguna pilih satu atau beberapa. Jangan mengunggah MP3 album utuh.
 2. Tanyakan genre dan suaranya bila belum disebut, misalnya akustik
    vokal wanita lembut, pop vokal pria, dangdut koplo. Setting cover
-   banyak pilihan, catat pilihan Buu.
+   banyak pilihan, catat pilihan pengguna.
 3. Cek buku catatan akun Yue:
    `python3 scripts/yue_catatan.py akun-daftar`
    Pakai akun yang jatah Cover-nya masih ada. Bila semua habis,
@@ -251,10 +251,10 @@ Jalur cover Yue:
    Kata sandi baru khusus akun itu lewat formulir aman. Jangan
    memilih login tersimpan akun lama, itu yang membuat pendaftaran
    tertahan kemarin. Bila situs meminta verifikasi email, berhenti
-   dan minta tautan verifikasinya dari Buu, jangan mencari sendiri.
+   dan minta tautan verifikasinya dari pengguna, jangan mencari sendiri.
 4. Upload lagu pilihan ke AI cover studio di yue.noizai.net, lirik
    dikenali otomatis, isi deskripsi cover sesuai genre dan vokal
-   pilihan Buu, satu kali generate. Tanpa pembayaran.
+   pilihan pengguna, satu kali generate. Tanpa pembayaran.
 5. Unduh dua versi hasilnya ke youtube-musik/cover-yue dengan nama
    membawa genre dan vokal, misalnya
    kita-lewati-berdua-cover-akustik-vokal-wanita-v1.mp3 dan v2.
@@ -270,7 +270,7 @@ Pilihan persiapan sesudah sumber lagu jelas:
   urutan tetap atau diacak, lagu dobel ditangani sesuai note.
 - Thumbnail dibuat ulang sendiri, lencana jumlah lagu sesuai isi.
 - Footage dari stok lokal youtube-musik/footage, tema apa pun yang
-  Buu stok: motor, mobil, jalan kaki, hujan, kota malam, alam.
+  pengguna stok: motor, mobil, jalan kaki, hujan, kota malam, alam.
 - Judul, deskripsi berisi daftar lagu dan Timestamp.
 - Jadwal upload: langsung, terjadwal, atau simpan dulu.
 
@@ -285,7 +285,7 @@ python3 scripts/render_batch.py --lagu <satu mp3> --footage youtube-musik/footag
 ```
 
 Hasil masuk youtube-musik/hasil-render beserta berkas Timestamp
-album. Buu periksa dulu. Sesudah Buu setuju, upload terjadwal:
+album. Pengguna periksa dulu. Sesudah pengguna setuju, upload terjadwal:
 
 ```bash
 python3 scripts/youtube_upload.py youtube-musik/hasil-render/video.mp4 --judul "Judul" --deskripsi-file deskripsi.txt --thumbnail youtube-musik/thumbnail/thumb.jpg --jadwal 2026-12-20T19:00:00+07:00
@@ -300,7 +300,7 @@ Sesudah instalasi, perintah ini bisa jalan tanpa mengulang alur:
   berapa yang baru masuk dan total stok lokal.
   `python3 scripts/drive_footage.py --folder-drive "Video Footage" --ke youtube-musik/footage`
 - Buat cover lagu: tampilkan daftar lagu siap terpecah dari Paket
-  Lagu lokal, atau terima link dan berkas dari Buu. Tanyakan genre
+  Lagu lokal, atau terima link dan berkas dari pengguna. Tanyakan genre
   dan vokal bila belum disebut. Proses dan pencatatan sama seperti
   langkah 11 jalur cover. Sesudah selesai tanya mau lanjut render
   atau disimpan dulu.
@@ -308,12 +308,12 @@ Sesudah instalasi, perintah ini bisa jalan tanpa mengulang alur:
   menampilkan lagu, genre, vokal, dan berkas tiap hasil cover.
 - Pecah album: `python3 scripts/pecah_lagu.py <folder Paket Lagu>`
 - Render dan upload: sama seperti langkah 12, upload tetap menunggu
-  pemeriksaan dan persetujuan Buu.
+  pemeriksaan dan persetujuan pengguna.
 
 ## Berkas di paket ini
 
 - SKILL.md: berkas ini.
-- README.md: cara pasang singkat untuk Buu.
+- README.md: cara pasang singkat untuk pengguna.
 - scripts/ytmp3.py: daftar video dan unduh Paket Lagu.
 - scripts/pecah_lagu.py: pecah album per lagu, tandai dobel.
 - scripts/render_batch.py: render footage lokal tanpa spektrum.

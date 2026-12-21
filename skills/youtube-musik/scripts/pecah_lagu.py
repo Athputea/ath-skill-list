@@ -128,7 +128,7 @@ def pecah(folder, paksa_senyap=False, lagu_min=60):
         }
         if dobel_dari:
             butir["note"] = (f"Dobel dengan lagu nomor {dobel_dari}. "
-                             "Tindakan menunggu Buu: dihapus, disimpan, "
+                             "Tindakan menunggu pengguna: dihapus, disimpan, "
                              "atau dipakai salah satu. Tidak dihapus "
                              "otomatis.")
         daftar.append(butir)
@@ -141,7 +141,7 @@ def pecah(folder, paksa_senyap=False, lagu_min=60):
     print(f"Selesai: {len(daftar)} lagu dari {sumber}, "
           f"{len(dobel)} ditandai dobel.")
     if dobel:
-        print("Note: lagu dobel hanya ditandai. Buu yang memutuskan "
+        print("Note: lagu dobel hanya ditandai. Pengguna yang memutuskan "
               "dihapus, disimpan, atau dipakai salah satu.")
     return hasil_json
 
