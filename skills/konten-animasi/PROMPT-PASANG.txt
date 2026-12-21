@@ -2,6 +2,15 @@ Pasang skill Konten Animasi dari repo ATH Skill List ini. Baca SKILL.md di folde
 
 PERINTAH PASANG TEGAS: Perintah "Install skill ini", "pasang skill ini", atau pasang paket ATH Skill List berarti pasang SEKALIGUS semua entri berstatus wajib di `daftar-skill.json`, termasuk skill/alat luar yang hanya tercantum sebagai link: youtube-agent-skill, anti-slop, yt-dlp, dan ffmpeg. Bukan hanya skill di dalam zip/repo. Jangan berhenti di laporan "belum kupasang" untuk entri wajib. Sesudah memasang, buktikan tiap skill/alat luar dengan versi atau perintah ceknya (misalnya `yt-dlp --version` dan `ffmpeg -version`). Entri optional seperti Remotion tetap tanya pengguna dulu. Bila pemasangan satu alat gagal, laporkan kegagalan spesifiknya dan lanjutkan memasang yang lain, jangan diam.
 
+FORMAT LAPORAN AKHIR WAJIB: Sesudah proses pasang selesai atau berhenti karena gagal, Muse wajib menutup dengan laporan akhir persis format ini, tidak boleh diganti ringkasan bebas:
+LAPORAN INSTALASI ATH SKILL LIST
+- Skill paket: [nama + versi tiap skill yang terpasang, satu per baris]
+- Wajib luar: youtube-agent-skill [terpasang/gagal + bukti versi atau cek], anti-slop [...], yt-dlp [versi], ffmpeg [versi]
+- Optional: Remotion [terpasang/tidak dipasang karena belum ditanya pengguna/ditolak pengguna]
+- Gagal: [nama + sebab spesifik, atau "tidak ada"]
+- Kesimpulan: SIAP / BELUM SIAP + satu kalimat alasan
+Aturan: jangan tulis SIAP bila ada entri wajib yang gagal atau belum terbukti versinya. Jangan mengklaim terpasang tanpa bukti cek. Laporan ini wajib ada walaupun instalasi gagal di tengah.
+
 Aturan yang sudah saya kunci, jangan ditanyakan ulang sebagai pilihan baru:
 - Bahasa dipilih saat produksi.
 - Mulai dari 10 pilihan ide, saya pilih nomor atau kasih ide sendiri.
